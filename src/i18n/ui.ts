@@ -302,7 +302,7 @@ export const ui = {
     'koushi.pageDesc': 'A minimalist, neuro-inclusive word fit puzzle. No ads, no time limits, no distractions. Just visual silence and pure cognitive flow.',
     'koushi.heroImgAlt': 'koushi App Screenshot',
 
-    'koushi.title': 'Experience Visual Silence',
+    'koushi.title': 'koushi',
     'koushi.intro': '<b>koushi</b> adapts the classic experience of analog puzzle books for phones and tablets by radically eliminating the sensory clutter of modern gaming apps. It is completely free of ads, time pressure, toxic gamification, and haptic feedback – and awarded the "Teacher Approved" badge by Google (ages 9+).',
 
     'koushi.h2_1': 'Neuro-Inclusive Design',
@@ -723,7 +723,7 @@ export const ui = {
     'koushi.pageDesc': 'Ein minimalistisches, neuro-inklusives Worträtsel. Keine Werbung, kein Zeitlimit, keine Ablenkung. Nur visuelle Stille und purer kognitiver Flow.',
     'koushi.heroImgAlt': 'koushi App Screenshot',
 
-    'koushi.title': 'Erlebe visuelle Stille',
+    'koushi.title': 'koushi',
     'koushi.intro': '<b>koushi</b> bringt das klassische Erlebnis analoger Rätselhefte auf Smartphone und Tablet und eliminiert dabei radikal die Reizüberflutung moderner Spiele-Apps. Komplett frei von Werbung, Zeitdruck, toxischer Gamification und haptischem Feedback – und von Google mit dem Prädikat "Von Pädagogen empfohlen" (ab 9 Jahren) ausgezeichnet.',
 
     'koushi.h2_1': 'Neuro-inklusives Design',
