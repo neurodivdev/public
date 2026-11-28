@@ -17,10 +17,6 @@
   --btn-text: #2D2D2D;
   --btn-hover: #9D4EDD;
   --border-color: #EEEEEE;
-
-  /* ASMR Titel Farben */
-  --title-text: #FFFFFF;
-  --title-outline: #7C4DFF;
 }
 
 [data-theme="dark"] {
@@ -34,10 +30,6 @@
   --btn-text: #1A1A2E;
   --btn-hover: #9D4EDD;
   --border-color: #2D2D2D;
-
-  /* ASMR Titel Farben (Dark) */
-  --title-text: #1C1B1F;
-  --title-outline: #CDA8FF;
 }
 
 body {

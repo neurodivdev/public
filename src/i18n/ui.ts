@@ -99,12 +99,6 @@ export const ui = {
     'calm.faq_5_a': "Absolutely not. Calm Color Reveal works completely offline. This makes it perfect for long car rides, flights, or any situation where you don't have a stable connection but your child needs a calming, safe activity.",
 
     // Preregistration
-    'prereg.pageTitle': "Calm Color Reveal",
-    'prereg.pageDesc': "A neuro-inclusive digital safe space for kids. 100% stress-free, ad-free, and gently stimulating. Pre-register now to claim your reward!",
-    'prereg.rewardTitle': "🎁 Exclusive Reward!",
-    'prereg.rewardDesc': 'Get the <strong>"Starter Pack"</strong> featuring 2 exclusive premium worlds (<em>"Wild Animals"</em> and <em>"Toy Box"</em>) for free when you pre-register today!',
-    'prereg.rewardTc': "*Terms & Conditions apply",
-    'prereg.ctaDesc': "Calm Color Reveal is launching soon. Pre-register now to dive in first and claim your Starter Pack!",
 
 
     // Prereg Terms
@@ -526,12 +520,6 @@ export const ui = {
     'calm.faq_5_a': "Absolut nicht. Calm Color Reveal funktioniert komplett offline. Sie eignet sich also perfekt für lange Autofahrten, Flüge oder Situationen, in denen keine stabile Verbindung verfügbar ist, das Kind aber eine beruhigende, sichere Beschäftigung braucht.",
 
     // Preregistration
-    'prereg.pageTitle': "Calm Color Reveal",
-    'prereg.pageDesc': "Ein reizarmes, digitales Safe Space für Kinder. 100% stressfrei. Jetzt vorregistrieren und Prämie sichern!",
-    'prereg.rewardTitle': "🎁 Exklusiver Bonus!",
-    'prereg.rewardDesc': 'Erhalte das <strong>"Starter-Paket"</strong> mit 2 exklusiven Premium-Welten (<em>"Wilde Tiere"</em> und <em>"Spielzeugkiste"</em>) kostenlos, wenn du dich jetzt vorregistrierst.',
-    'prereg.rewardTc': "*Nutzungsbedingungen gelten",
-    'prereg.ctaDesc': "Calm Color Reveal steht kurz vor der Veröffentlichung. Melde dich jetzt an, um als Erstes einzutauchen und dir dein Starter-Paket zu sichern!",
 
 
     // Prereg Terms
