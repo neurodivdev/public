@@ -64,3 +64,8 @@ test('it should switch off transitions and animations when the user prefers redu
 test('it should show a visible focus ring for keyboard navigation', () => {
   assert.match(css, /:focus-visible\s*\{[^}]*outline:/);
 });
+
+test('it should use the self-hosted brand fonts for body text and headings', () => {
+  assert.match(css, /--font-body:\s*'Atkinson Hyperlegible Next Variable'/);
+  assert.match(css, /--font-heading:\s*'Nunito Variable'/);
+});
