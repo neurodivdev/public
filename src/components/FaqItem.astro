@@ -72,6 +72,11 @@ const { question, answer } = Astro.props;
     width: 24px;
     height: 24px;
     flex-shrink: 0;
+    color: var(--text-muted);
+    transition: color 0.2s ease;
+  }
+
+  .faq-question:hover .icon-wrapper {
     color: var(--accent-text);
   }
 

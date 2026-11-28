@@ -75,7 +75,7 @@ h1, h2, h3, .brand-link {
 }
 
 .content-section h2 {
-  color: var(--text-color);
+  color: var(--accent-text);
   font-size: 1.45em;
   margin: 0 0 16px 0;
 }
