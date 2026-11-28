@@ -133,21 +133,19 @@ export const ui = {
     'nalua.heroImgAlt': "nalua app - A dark smartphone screen showing visual silence and sensory feedback for deep relaxation",
 
     'nalua.title': "nalua",
-    'nalua.intro': "<strong>Feel your breath without ever looking at the screen.</strong> nalua is a calm, sensory tool for deep relaxation, designed for neurodivergent people and a peaceful retreat for everyone else. No setup, no noise. Just you and your breath.",
+    'nalua.intro': "<strong>Feel your breath without looking at the screen.</strong> nalua is a calm, sensory breathing app for deep relaxation. It was designed for neurodivergent people and works just as well for anyone who needs a quiet moment. No setup, no noise. Just you and your breath.",
 
     'nalua.h2_1': "Effortless & Low-Stimulation",
-    'nalua.p_1': "Unlike other breathing apps that pressure you with streaks and notifications, or overwhelm you with complex settings, nalua respects your peace:",
-    'nalua.li_1_1': "<strong>Effortless Start:</strong> No accounts, no onboarding, no pressure. Open the app and find your rhythm with a single tap.",
-    'nalua.li_1_2': "<strong>Feel the Breath:</strong> Experience gentle, organic vibrations that simulate the expansion of your lungs. Designed to be used with your eyes closed.",
-    'nalua.li_1_3': "<strong>Visual Silence:</strong> A radically low-stimulation design on a deep black OLED background. No distractions, no sharp edges. Just calm.",
+    'nalua.p_1': "Many breathing apps push you with streaks and notifications or overwhelm you with settings. nalua leaves all of that out.",
+    'nalua.p_1_1': "There is no account and no onboarding. You open the app and find your rhythm with a single tap.",
+    'nalua.p_1_2': "Gentle, organic vibrations follow the rise and fall of your lungs, so you can hold your phone, close your eyes and simply feel along. The screen stays deep black with a single soft shape, no sharp edges and nothing else to look at.",
 
     'nalua.h2_2': "Your Digital Retreat",
-    'nalua.li_2_1': "<strong>Endless or with a Timer:</strong> No goals, never a countdown. Breathe without limits for as long as you need – or choose 5, 10 or 15 minutes.",
-    'nalua.li_2_2': "<strong>Gentle Fade-Out:</strong> If you fall asleep, nalua fades out gently to keep your environment quiet and save your battery.",
-    'nalua.li_2_3': "<strong>Ethical & Private:</strong> 100% ad-free and no trackers. nalua works completely offline and respects your data.",
+    'nalua.p_2_1': "There are no goals and never a countdown. Breathe for as long as you need, or pick 5, 10 or 15 minutes. If you fall asleep, nalua fades out gently, so the room stays quiet and your battery lasts.",
+    'nalua.p_2_2': "nalua has no ads and no trackers, and it works completely offline.",
 
-    'nalua.h2_3': "Honest Appreciation",
-    'nalua.p_3': "nalua is and always will be <strong>completely free</strong>. If the app helps you, you can support a solo developer with a simple \"pay-what-you-want\" donation. No paywalls, just honest appreciation.",
+    'nalua.h2_3': "Free, With an Optional Donation",
+    'nalua.p_3': "nalua is and will stay <strong>completely free</strong>. If it helps you, you can support me with a pay-what-you-want donation. There is no paywall, and nothing gets locked away.",
     'nalua.privacy.url': "nalua/privacy-policy",
 
     'nalua.ctaTitle': "Ready to feel your breath?",
@@ -546,21 +544,19 @@ export const ui = {
     'nalua.heroImgAlt': "nalua App - Ein dunkles Smartphone-Display, das visuelle Stille und fühlbares Feedback zur Entspannung zeigt",
 
     'nalua.title': "nalua",
-    'nalua.intro': "<strong>Spüre deinen Atem, ohne auf den Bildschirm zu schauen.</strong> nalua ist ein ruhiges, sensorisches Werkzeug für tiefe Entspannung – entwickelt für neurodivergente Menschen und ein echtes Aufatmen für jeden, der einen Moment der Ruhe sucht. Keine Einrichtung, kein Lärm – nur du und dein Atem.",
+    'nalua.intro': "<strong>Spüre deinen Atem, ohne auf den Bildschirm zu schauen.</strong> nalua ist eine ruhige, sensorische Atem-App für tiefe Entspannung. Sie wurde für neurodivergente Menschen entwickelt und tut allen gut, die einen ruhigen Moment brauchen. Keine Einrichtung, kein Lärm. Nur du und dein Atem.",
 
-    'nalua.h2_1': "Mühelos & Reizarm",
-    'nalua.p_1': "Im Gegensatz zu anderen Atem-Apps, die dich mit Streaks und Benachrichtigungen unter Druck setzen oder mit komplexen Einstellungen überfordern, respektiert nalua deinen Frieden:",
-    'nalua.li_1_1': "<strong>Müheloser Start:</strong> Keine Konten, kein Onboarding, kein Druck. Öffne die App und komme mit einem einzigen Tippen zur Ruhe.",
-    'nalua.li_1_2': "<strong>Spüre deinen Atem:</strong> Erlebe sanfte, organische Vibrationen, die die Ausdehnung deiner Lungen simulieren. Entwickelt, um mit geschlossenen Augen genutzt zu werden.",
-    'nalua.li_1_3': "<strong>Visuelle Stille:</strong> Ein radikal reizarmes Design auf einem tiefschwarzen OLED-Hintergrund. Keine Ablenkungen, keine scharfen Kanten – einfach nur Ruhe.",
+    'nalua.h2_1': "Mühelos & reizarm",
+    'nalua.p_1': "Viele Atem-Apps setzen dich mit Streaks und Benachrichtigungen unter Druck oder überfordern dich mit Einstellungen. nalua lässt das alles weg.",
+    'nalua.p_1_1': "Es gibt kein Konto und kein Onboarding. Du öffnest die App und findest mit einem einzigen Tippen deinen Rhythmus.",
+    'nalua.p_1_2': "Sanfte, organische Vibrationen folgen dem Heben und Senken deiner Lunge. Du kannst das Handy einfach halten, die Augen schließen und mitspüren. Der Bildschirm bleibt tiefschwarz mit einer einzigen weichen Form, ohne scharfe Kanten und ohne sonstige Ablenkung.",
 
     'nalua.h2_2': "Dein digitaler Rückzugsort",
-    'nalua.li_2_1': "<strong>Endlos oder mit Timer:</strong> Keine Ziele, niemals ein Countdown. Atme ohne Grenzen, so lange du brauchst – oder wähle 5, 10 oder 15 Minuten.",
-    'nalua.li_2_2': "<strong>Sanftes Ausblenden:</strong> Wenn du einschläfst, blendet nalua sanft aus, um deinen Akku zu schonen und deine Umgebung ruhig zu halten.",
-    'nalua.li_2_3': "<strong>Ethisch & Privat:</strong> 100 % werbefrei und ohne Tracker. nalua funktioniert komplett offline und respektiert deine Daten.",
+    'nalua.p_2_1': "Es gibt keine Ziele und nie einen Countdown. Atme so lange, wie du brauchst, oder wähle 5, 10 oder 15 Minuten. Wenn du einschläfst, blendet nalua sanft aus, damit es ruhig bleibt und dein Akku geschont wird.",
+    'nalua.p_2_2': "nalua hat keine Werbung und keine Tracker und funktioniert komplett offline.",
 
-    'nalua.h2_3': "Ehrliche Wertschätzung",
-    'nalua.p_3': "nalua ist und bleibt <strong>komplett kostenlos</strong>. Wenn dir die App hilft, kannst du einen Solo-Entwickler mit einer einfachen \"Zahl-was-du-willst\"-Spende unterstützen. Keine Paywalls, nur ehrliche Wertschätzung.",
+    'nalua.h2_3': "Kostenlos, mit freiwilliger Spende",
+    'nalua.p_3': "nalua ist und bleibt <strong>komplett kostenlos</strong>. Wenn dir die App hilft, kannst du mich mit einer Spende in selbst gewählter Höhe unterstützen. Es gibt keine Paywall, und nichts wird weggesperrt.",
     'nalua.privacy.url': "nalua/datenschutz",
 
     'nalua.ctaTitle': "Bereit deinen Atem zu spüren?",
