@@ -9,32 +9,32 @@
 :root {
   --font-body: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
   --font-heading: 'Nunito Variable', system-ui, sans-serif;
-  --bg-color: #FAFAFA;
+  --bg-color: #FAF8F5;
   --card-bg: #FFFFFF;
-  --text-color: #2D2D2D;
-  --text-muted: #666666;
-  --accent-primary: #00B4D8;
-  --accent-text: #00799A;
-  --accent-secondary: #8A3FCB;
-  --btn-bg: #00B4D8;
-  --btn-text: #2D2D2D;
-  --btn-hover: #9D4EDD;
-  --btn-hover-text: #FFFFFF;
-  --border-color: #EEEEEE;
+  --text-color: #2B2A33;
+  --text-muted: #5F5D68;
+  --accent-primary: #9ADCEB;
+  --accent-text: #00708C;
+  --accent-secondary: #A43C74;
+  --btn-bg: #9ADCEB;
+  --btn-text: #2B2A33;
+  --btn-hover: #F6C9DF;
+  --btn-hover-text: #2B2A33;
+  --border-color: #ECE8E3;
 }
 
 [data-theme="dark"] {
-  --bg-color: #0D0D0F;
+  --bg-color: #0E0E11;
   --card-bg: #17171B;
-  --text-color: #EDEBE6;
-  --text-muted: #A3A3A3;
-  --accent-primary: #03DAC6;
-  --accent-text: #03DAC6;
-  --accent-secondary: #BB86FC;
-  --btn-bg: #03DAC6;
-  --btn-text: #0D0D0F;
-  --btn-hover: #BB86FC;
-  --btn-hover-text: #0D0D0F;
+  --text-color: #ECEAF0;
+  --text-muted: #A6A3AD;
+  --accent-primary: #7FD3E6;
+  --accent-text: #7FD3E6;
+  --accent-secondary: #F2A7CC;
+  --btn-bg: #7FD3E6;
+  --btn-text: #0E0E11;
+  --btn-hover: #F2A7CC;
+  --btn-hover-text: #0E0E11;
   --border-color: #2A2A30;
 }
 
