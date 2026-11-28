@@ -5,7 +5,7 @@ import ButtonIcon from './ButtonIcon.astro';
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 ---
-<button id="theme-btn" class="control-btn" aria-label="Erscheinungsbild anpassen">
+<button id="theme-btn" class="control-btn" aria-label={t('themeBtnAriaLabel')}>
   <ButtonIcon name="sun" class="icon-light" /><ButtonIcon name="moon" class="icon-dark" /> <span class="theme-btn-label">{t('themeBtnText')}</span>
 </button>
 
