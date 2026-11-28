@@ -1,7 +1,7 @@
 ---
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
 import { ui } from '../i18n/ui';
-import ButtonIcon from './ButtonIcon.astro';
+import Icon from './Icon.astro';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -46,7 +46,7 @@ if (translationKey) {
   style="text-decoration: none;"
   onclick="event.preventDefault(); window.location.replace(this.href);"
 >
-  <ButtonIcon name="globe" /> <span class="lang-btn-label">{t('langBtnText')}</span>
+  <Icon name="globe" /> <span class="lang-btn-label">{t('langBtnText')}</span>
 </a>
 
 <style>

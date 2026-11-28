@@ -1,12 +1,12 @@
 ---
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
-import ButtonIcon from './ButtonIcon.astro';
+import Icon from './Icon.astro';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 ---
 <button id="theme-btn" class="control-btn" aria-label={t('themeBtnAriaLabel')}>
-  <ButtonIcon name="sun" class="icon-light" /><ButtonIcon name="moon" class="icon-dark" /> <span class="theme-btn-label">{t('themeBtnText')}</span>
+  <Icon name="sun" class="icon-light" /><Icon name="moon" class="icon-dark" /> <span class="theme-btn-label">{t('themeBtnText')}</span>
 </button>
 
 <script is:inline>
