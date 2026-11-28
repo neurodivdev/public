@@ -45,14 +45,10 @@ const headerImg = images[localizedPath]?.default || images[defaultPath]?.default
   </FeatureSection>
 
   <FeatureSection title={t('calm.safeTitle')} intro={t('calm.safeIntro')}>
-    <ul class="custom-list">
-      <li set:html={t('calm.safe1')} />
-      <li set:html={t('calm.safe2')} />
-      <li set:html={t('calm.safe3')} />
-      <li set:html={t('calm.safe4')} />
-      <li set:html={t('calm.safe5')} />
-      <li set:html={t('calm.safe6')} />
-    </ul>
+    <p>{t('calm.safe_p1')}</p>
+    <p>{t('calm.safe_p2')}</p>
+    <p>{t('calm.safe_p3')}</p>
+    <p>{t('calm.safe_p4')}</p>
   </FeatureSection>
 
   <CtaSection
