@@ -28,7 +28,7 @@ export const ui = {
     'app_yurua_title': 'yurua',
     'app_yurua_desc': 'Resolve decision paralysis without pressure. A neuro-inclusive, calming tool to help you filter options and make everyday choices at your own pace.',
     'app_2048_title': 'abayo 2048',
-    'app_2048_desc': 'The classic swipe-and-merge puzzle, rebuilt as handcrafted levels with walls, holes and portals. No ads, no timer, no pressure – just calm strategy.',
+    'app_2048_desc': 'The classic swipe-and-merge puzzle, rebuilt as handcrafted levels with walls, holes and portals. No ads, no timer, no pressure. Just calm strategy.',
     'footerCopyright': "All rights reserved.",
     'footerAbout': "About neuro\u00a0/\u2006dev",
     'footerImprint': "Legal Notice",
@@ -190,7 +190,7 @@ export const ui = {
     // --- yurua Unterseite ---
     'yurua.pageTitle': "yurua | Decide with Ease & Resolve Paralysis",
     'yurua.pageDesc': "A calm, zero-pressure decision maker and random picker for neurodivergent people. For overwhelm, executive dysfunction, anxiety and decision fatigue. Free, offline, no ads.",
-    'yurua.heroImgAlt': "yurua – many clothing options flow into a soft 'Decide for me' button that picks a single one: blue t-shirt",
+    'yurua.heroImgAlt': "yurua: many clothing options flow into a soft 'Decide for me' button that picks a single one: blue t-shirt",
 
     'yurua.title': "yurua",
     'yurua.intro': "<strong>A calm decision maker and random picker, built for neurodivergent people.</strong> When choosing what to eat, which task to start or how to spend your evening feels impossible, yurua gives you a quiet place to begin. It was made for overwhelm, executive dysfunction, ADHD paralysis, anxiety and decision fatigue, without adding more noise.",
@@ -335,8 +335,8 @@ export const ui = {
 
     // abayo 2048
     'plus2048.pageTitle': "abayo 2048 | Walls, Holes & Portals Brainteaser",
-    'plus2048.pageDesc': "A calm, handcrafted 2048 puzzle with walls, holes and portals. No ads, no timer, no tracking – just strategy and visual silence.",
-    'plus2048.heroImgAlt': "abayo 2048 – the number 2048 with a glowing black hole in place of the zero",
+    'plus2048.pageDesc': "A calm, handcrafted 2048 puzzle with walls, holes and portals. No ads, no timer, no tracking. Just strategy and visual silence.",
+    'plus2048.heroImgAlt': "abayo 2048: the number 2048 with a glowing black hole in place of the zero",
 
     'plus2048.title': "abayo 2048",
     'plus2048.intro': "<strong>The swipe-and-merge game you already know, turned into a handcrafted puzzle.</strong> You slide all numbers at once, merge equal values and try to reach each level's goal. This time, though, walls, holes and portals are in your way. No timer, no daily streaks, no pop-ups and no ads. Just you, the grid and a quiet design with a deep black theme.",
@@ -384,11 +384,11 @@ export const ui = {
 
     // abayo 2048 – Challenge
     'plus2048.challenge_pageTitle': "Challenge | abayo 2048",
-    'plus2048.challenge_pageDesc': "You've been challenged in abayo 2048. Same level, same randomness – can you beat it in fewer moves?",
+    'plus2048.challenge_pageDesc': "You've been challenged in abayo 2048. Same level, same randomness. Can you beat it in fewer moves?",
     'plus2048.challenge_title': "You've been challenged!",
     'plus2048.challenge_fromUnknown': "Someone challenged you in abayo 2048.",
     'plus2048.challenge_fromNamed': "{name} challenged you in abayo 2048.",
-    'plus2048.challenge_intro': "Same level, same randomness – can you do it in fewer moves?",
+    'plus2048.challenge_intro': "Same level, same randomness. Can you do it in fewer moves?",
     'plus2048.challenge_codeTitle': "Already have the app?",
     'plus2048.challenge_codeIntro': "Open <strong>Challenges → Enter code</strong> and paste this code:",
     'plus2048.challenge_copyBtn': "Copy code",
@@ -405,7 +405,7 @@ export const ui = {
   },
   de: {
     'pageTitle': "neuro\u00a0/\u2006dev | Digitale Rückzugsorte. Null Reizüberflutung.",
-    'pageDesc': "Digitale Rückzugsorte. Null Reizüberflutung. Ich entwickle ruhige Apps ohne Werbung und Dopamin-Fallen – für neurodivergente Menschen und alle, die Ruhe suchen.",
+    'pageDesc': "Digitale Rückzugsorte. Null Reizüberflutung. Ich entwickle ruhige Apps ohne Werbung und Dopamin-Fallen, für neurodivergente Menschen und alle, die Ruhe suchen.",
     'themeBtnText': "Modus",
     'langBtnText': "EN",
     'langBtnAriaLabel': "Zu Englisch wechseln (EN)",
@@ -422,15 +422,15 @@ export const ui = {
     'app_neben_title': 'neben',
     'app_neben_desc': "Body Doubling ohne Schuldgefühle. Ein ruhiger Tier-Begleiter arbeitet still neben dir, und wenn du kurz weg musst, wartet er einfach. Mit Blick auf Menschen mit ADHS, Autismus und PDA gestaltet. Keine Kamera, keine Streaks, kein Abo.",
     'app_nalua_title': 'nalua',
-    'app_nalua_desc': 'Eine spürbare Atem-App für tiefe Entspannung und gegen Reizüberflutung. Finde deinen Rhythmus mit geschlossenen Augen – ganz ohne Bildschirm, Druck oder Ablenkung.',
+    'app_nalua_desc': 'Eine spürbare Atem-App für tiefe Entspannung und gegen Reizüberflutung. Finde deinen Rhythmus mit geschlossenen Augen, ganz ohne Bildschirm, Druck oder Ablenkung.',
     'app_koushi_title': 'koushi',
     'app_koushi_desc': 'Ein minimalistisches, neuro-inklusives Gitterrätsel. Keine Werbung, kein Zeitdruck, keine Ablenkungen. Einfach visuelle Stille und purer kognitiver Flow.',
     'app_calm-color-reveal_title': "Calm Color Reveal",
-    'app_calm-color-reveal_desc': "Ein reizarmes, stressfreies Ausmal-Abenteuer für Kinder und Erwachsene. Wecke eine Welt voller Farben auf – ganz ohne Druck und Game Over.",
+    'app_calm-color-reveal_desc': "Ein reizarmes, stressfreies Ausmal-Abenteuer für Kinder und Erwachsene. Wecke eine Welt voller Farben auf, ganz ohne Druck und Game Over.",
     'app_yurua_title': 'yurua',
-    'app_yurua_desc': 'Entscheidungsparalyse auflösen – ganz ohne Druck. Ein reizarmes, neuro-inklusives Tool, das dir hilft, Alltagsentscheidungen im eigenen Tempo zu treffen.',
+    'app_yurua_desc': 'Entscheidungsparalyse sanft auflösen. Ein reizarmes, neuro-inklusives Tool, das dir hilft, Alltagsentscheidungen ohne Druck und im eigenen Tempo zu treffen.',
     'app_2048_title': 'abayo 2048',
-    'app_2048_desc': 'Das bekannte Wisch-und-Verschmelz-Spiel als handgebautes Denkspiel mit Wänden, Löchern und Portalen. Keine Werbung, kein Timer, kein Druck – nur ruhige Strategie.',
+    'app_2048_desc': 'Das bekannte Wisch-und-Verschmelz-Spiel als handgebautes Denkspiel mit Wänden, Löchern und Portalen. Keine Werbung, kein Timer, kein Druck. Nur ruhige Strategie.',
     'footerCopyright': "Alle Rechte vorbehalten.",
     'footerAbout': "Über neuro\u00a0/\u2006dev",
     'footerImprint': "Impressum",
@@ -529,7 +529,7 @@ export const ui = {
 
     // nalua
     'nalua.pageTitle': "nalua | Spürbare Atem-App gegen Reizüberflutung",
-    'nalua.pageDesc': "Spüre deinen Atem, ohne auf den Bildschirm zu schauen. nalua ist eine ruhige Atem-App – entwickelt für neurodivergente Menschen und gegen Reizüberflutung.",
+    'nalua.pageDesc': "Spüre deinen Atem, ohne auf den Bildschirm zu schauen. nalua ist eine ruhige Atem-App, entwickelt für neurodivergente Menschen und gegen Reizüberflutung.",
     'nalua.heroImgAlt': "nalua App - Ein dunkles Smartphone-Display, das visuelle Stille und fühlbares Feedback zur Entspannung zeigt",
 
     'nalua.title': "nalua",
@@ -567,9 +567,9 @@ export const ui = {
     'nalua.faq_5_q': "Muss ich ein Konto erstellen oder Einstellungen vornehmen?",
     'nalua.faq_5_a': "Nein. nalua verzichtet komplett auf Accounts und komplexe Einstellungen. Es gibt nicht einmal eine Berechtigungsabfrage: Deine Atemübungen (inklusive der Vibrationen) laufen nahtlos im Hintergrund weiter, wenn du deinen Bildschirm sperrst. Öffne einfach die App und starte deine Lieblings-Atemübung mit einem einzigen Tippen.",
     'nalua.faq_6_q': "Warum gibt es keine Streaks, Level oder Ziele?",
-    'nalua.faq_6_a': "Klassische Gesundheits-Apps setzen oft auf Gamification, um Nutzer in der App zu halten. Ich glaube: Wer akut überreizt ist oder sein Nervensystem regulieren möchte, braucht keinen zusätzlichen Druck durch „300-Tage-Streaks“ oder Benachrichtigungen. <em>nalua</em> ist ein digitaler Rückzugsort. Es gibt keine Ziele zu erreichen – du öffnest die App, atmest durch und schließt sie wieder, völlig ohne schlechtes Gewissen.",
+    'nalua.faq_6_a': "Klassische Gesundheits-Apps setzen oft auf Gamification, um Nutzer in der App zu halten. Ich glaube: Wer akut überreizt ist oder sein Nervensystem regulieren möchte, braucht keinen zusätzlichen Druck durch „300-Tage-Streaks“ oder Benachrichtigungen. <em>nalua</em> ist ein digitaler Rückzugsort. Es gibt keine Ziele zu erreichen. Du öffnest die App, atmest durch und schließt sie wieder, völlig ohne schlechtes Gewissen.",
     'nalua.faq_7_q': "Läuft die App wirklich endlos durch?",
-    'nalua.faq_7_a': "Fast. Wenn du eine feste Dauer möchtest, kannst du 5, 10 oder 15 Minuten wählen – ein sichtbarer Countdown läuft dabei nie. Im Endlos-Modus läuft <em>nalua</em> für eine volle Stunde kontinuierlich durch. So hast du alle Zeit der Welt, um dich aus einer Reizüberflutung zu lösen oder sanft einzuschlafen. Nach 60 Minuten blendet die App das haptische Feedback sanft aus, um deinen Akku zu schonen und deine Umgebung ruhig zu halten. Wenn du weiteratmen möchtest, reicht ein einziges Tippen.",
+    'nalua.faq_7_a': "Fast. Wenn du eine feste Dauer möchtest, kannst du 5, 10 oder 15 Minuten wählen. Einen sichtbaren Countdown gibt es dabei nie. Im Endlos-Modus läuft <em>nalua</em> für eine volle Stunde kontinuierlich durch. So hast du alle Zeit der Welt, um dich aus einer Reizüberflutung zu lösen oder sanft einzuschlafen. Nach 60 Minuten blendet die App das haptische Feedback sanft aus, um deinen Akku zu schonen und deine Umgebung ruhig zu halten. Wenn du weiteratmen möchtest, reicht ein einziges Tippen.",
     'nalua.faq_8_q': "Was passiert mit meinen Daten?",
     'nalua.faq_8_a': "Absolut nichts. <em>nalua</em> erfordert kein Konto, kein Onboarding und hat keine Tracker eingebaut. Die App läuft zu 100 % offline auf deinem Gerät. Dein Atem und dein Nervensystem gehören dir, und deine Daten verlassen niemals dein Smartphone.",
     'nalua.faq_9_q': "Ist nalua wirklich kostenlos oder gibt es versteckte Abos?",
@@ -583,7 +583,7 @@ export const ui = {
     'beta.step2.title': 'App herunterladen',
     'beta.step2.desc': 'Sobald du in der Gruppe bist, kannst du {appName} direkt installieren.',
     'beta.step2.btn': '2. Bei Google Play laden',
-    'beta.introWithIos': '{appName} befindet sich aktuell in einer geschlossenen Beta-Phase. Wenn du die App schon vor dem offiziellen Release ausprobieren möchtest, freue ich mich riesig über dich als Tester! So machst du mit – auf Android oder iPhone:',
+    'beta.introWithIos': '{appName} befindet sich aktuell in einer geschlossenen Beta-Phase. Wenn du die App schon vor dem offiziellen Release ausprobieren möchtest, freue ich mich riesig über dich als Tester! So machst du mit, auf Android oder iPhone:',
     'beta.android.title': 'Android',
     'beta.ios.title': 'iPhone & iPad',
     'beta.ios.desc': 'Tritt der öffentlichen Beta über Apples kostenlose TestFlight-App bei. TestFlight führt dich durch die Installation.',
@@ -592,7 +592,7 @@ export const ui = {
     // --- yurua Unterseite ---
     'yurua.pageTitle': "yurua | Entspannt entscheiden",
     'yurua.pageDesc': "Eine reizarme Entscheidungshilfe und ein druckfreier Zufallsgenerator für neurodivergente Menschen. Bei Überforderung, ADHS-Paralyse, Overthinking und PDA. Kostenlos, offline, ohne Werbung.",
-    'yurua.heroImgAlt': "yurua – viele Kleidungsoptionen fließen in einen sanften 'Entscheide du für mich'-Button, der eine einzige auswählt: blaues T-Shirt",
+    'yurua.heroImgAlt': "yurua: viele Kleidungsoptionen fließen in einen sanften 'Entscheide du für mich'-Button, der eine einzige auswählt: blaues T-Shirt",
 
     'yurua.title': "yurua",
     'yurua.intro': "<strong>Eine ruhige Entscheidungshilfe und ein Zufallsgenerator ohne Druck, gemacht für neurodivergente Menschen.</strong> Wenn ADHS-Paralyse, Autismus oder Overthinking alltägliche Entscheidungen unmöglich wirken lassen, etwa was du isst, mit welcher Aufgabe du beginnst oder wie du deinen Abend verbringst, hilft dir yurua, den nächsten Schritt zu finden.",
@@ -683,11 +683,11 @@ export const ui = {
 
     'yurua.faq_title': "FAQ",
     'yurua.faq_1_q': "Was ist yurua und für wen ist die App gedacht?",
-    'yurua.faq_1_a': "<b>yurua</b> ist eine ruhige Entscheidungshilfe und ein Zufallsgenerator für alltägliche Entscheidungen. Die App ist für neurodivergente Menschen gemacht – ADHS, Autismus, AuDHD, PDA – und für alle, die blockieren, wenn zu viele Optionen, Anforderungen oder Entscheidungen gleichzeitig auf sie einprasseln.",
+    'yurua.faq_1_a': "<b>yurua</b> ist eine ruhige Entscheidungshilfe und ein Zufallsgenerator für alltägliche Entscheidungen. Die App ist für neurodivergente Menschen mit ADHS, Autismus, AuDHD oder PDA gemacht und für alle, die blockieren, wenn zu viele Optionen, Anforderungen oder Entscheidungen gleichzeitig auf sie einprasseln.",
     'yurua.faq_2_q': "Was unterscheidet yurua von einem Glücksrad?",
     'yurua.faq_2_a': "Glücksräder sind laut, grell und wie ein Casinospiel gestaltet. <b>yurua</b> nutzt sanfte Übergänge statt drehender Animationen, hetzt dich nie und lässt dich jeden Vorschlag mit einem Tippen überstimmen. Bei langen Listen hilft dir die App, Schritt für Schritt einzugrenzen, statt alles dem Zufall zu überlassen.",
     'yurua.faq_3_q': "Fragt mich yurua, wie ich mich fühle?",
-    'yurua.faq_3_a': "Nein. Vielen Menschen fällt es schwer, ihre Gefühle zu benennen – besonders bei Überforderung. yurua stellt nur einfache, sachliche Fragen, zum Beispiel ob du lieber etwas Vertrautes oder etwas Neues möchtest oder wie viel Aufwand es sein darf.",
+    'yurua.faq_3_a': "Nein. Vielen Menschen fällt es schwer, ihre Gefühle zu benennen, besonders bei Überforderung. yurua stellt nur einfache, sachliche Fragen, zum Beispiel ob du lieber etwas Vertrautes oder etwas Neues möchtest oder wie viel Aufwand es sein darf.",
     'yurua.faq_4_q': "Ist yurua wirklich kostenlos?",
     'yurua.faq_4_a': "Ja. Alle Funktionen sind kostenlos, ohne Werbung, Abos oder Paywalls. Wenn du möchtest, kannst du die Entwicklung mit einer freiwilligen Einmal-Spende in der App unterstützen.",
     'yurua.faq_5_q': "Kann ich yurua für große oder medizinische Entscheidungen nutzen?",
@@ -724,21 +724,21 @@ export const ui = {
     'koushi.faq_2_a': "Die meisten modernen Rätsel-Apps sind laut, voller Werbung und nutzen toxische Gamification wie Timer und Streaks, um dich abhängig zu machen. <b>koushi</b> verzichtet auf all das. Es gibt keine blinkenden Banner, keine tickenden Uhren, kein haptisches Feedback und keine roten Fehlermeldungen. Du spielst komplett in deinem eigenen Tempo.",
 
     'koushi.faq_3_q': "Wie helfen mir 'Smart Dimming' und der 'Entwurfs-Modus'?",
-    'koushi.faq_3_a': "Diese Funktionen wurden entwickelt, um die kognitive Belastung drastisch zu senken. <strong>Smart Dimming</strong> dunkelt inkompatible Felder automatisch ab, sobald du ein Wort antippst, sodass du nicht das ganze Gitter absuchen musst. Der <strong>Entwurfs-Modus (Draft Mode)</strong> erlaubt es dir, Wörter wie mit einem Bleistift probehalber zu platzieren – ein sicherer Raum zum Experimentieren ohne Angst vor Fehlern.",
+    'koushi.faq_3_a': "Diese Funktionen wurden entwickelt, um die kognitive Belastung drastisch zu senken. <strong>Smart Dimming</strong> dunkelt inkompatible Felder automatisch ab, sobald du ein Wort antippst, sodass du nicht das ganze Gitter absuchen musst. Der <strong>Entwurfs-Modus (Draft Mode)</strong> erlaubt es dir, Wörter wie mit einem Bleistift probehalber zu platzieren. So kannst du ohne Angst vor Fehlern experimentieren.",
 
     'koushi.faq_4_q': "Warum gibt es keine Daily-Streaks oder Highscores?",
-    'koushi.faq_4_a': "Ich glaube, dass Spiele deine Zeit und mentale Gesundheit respektieren sollten. Streaks erzeugen oft FOMO (die Angst, etwas zu verpassen) und künstlichen Druck. Bei <b>koushi</b> kannst du das kostenlose Tagesrätsel lösen, ein paar Tage pausieren und die Rätsel der letzten 7 Tage in Ruhe nachholen – ganz ohne schlechtes Gewissen. Mit Premium steht dir das komplette Archiv aller vergangenen Rätsel offen.",
+    'koushi.faq_4_a': "Ich glaube, dass Spiele deine Zeit und mentale Gesundheit respektieren sollten. Streaks erzeugen oft FOMO (die Angst, etwas zu verpassen) und künstlichen Druck. Bei <b>koushi</b> kannst du das kostenlose Tagesrätsel lösen, ein paar Tage pausieren und die Rätsel der letzten 7 Tage in Ruhe nachholen, ganz ohne schlechtes Gewissen. Mit Premium steht dir das komplette Archiv aller vergangenen Rätsel offen.",
 
     'koushi.faq_5_q': "Ist koushi wirklich kostenlos oder gibt es versteckte Abos?",
-    'koushi.faq_5_a': "Es gibt null Abos und null Werbung. Kostenlos erhältst du ein Starter-Paket mit 20 Leveln, die Tagesrätsel der letzten 7 Tage und alle Farb-Themes. Wenn du mehr möchtest, schaltet ein einziger Premium-Einmalkauf alle aktuellen und zukünftigen Level-Pakete und das komplette Archiv der Tagesrätsel frei. Keine Einzelpakete, keine Dark Patterns – und du unterstützt damit dieses Solo-Entwickler-Projekt.",
+    'koushi.faq_5_a': "Es gibt null Abos und null Werbung. Kostenlos erhältst du ein Starter-Paket mit 20 Leveln, die Tagesrätsel der letzten 7 Tage und alle Farb-Themes. Wenn du mehr möchtest, schaltet ein einziger Premium-Einmalkauf alle aktuellen und zukünftigen Level-Pakete und das komplette Archiv der Tagesrätsel frei. Es gibt keine Einzelpakete und keine Dark Patterns, und mit deinem Kauf unterstützt du ein Ein-Personen-Projekt.",
 
     'koushi.faq_6_q': "Brauche ich einen Account oder Internet, um zu spielen?",
-    'koushi.faq_6_a': "Nein. <b>koushi</b> funktioniert zu 100 % offline. Du musst keinen Account anlegen, es gibt keine Tracker und ich sammle absolut keine persönlichen Daten. Dein Spielfortschritt bleibt lokal auf deinem Gerät – ein absolut sicheres Umfeld für die ganze Familie.",
+    'koushi.faq_6_a': "Nein. <b>koushi</b> funktioniert zu 100 % offline. Du musst keinen Account anlegen, es gibt keine Tracker und ich sammle absolut keine persönlichen Daten. Dein Spielfortschritt bleibt lokal auf deinem Gerät. Das macht koushi zu einem sicheren Umfeld für die ganze Familie.",
 
     // abayo 2048
     'plus2048.pageTitle': "abayo 2048 | Denkspiel mit Wänden, Löchern & Portalen",
-    'plus2048.pageDesc': "Ein ruhiges, handgebautes 2048-Denkspiel mit Wänden, Löchern und Portalen. Keine Werbung, kein Timer, kein Tracking – nur Strategie und visuelle Stille.",
-    'plus2048.heroImgAlt': "abayo 2048 – die Zahl 2048 mit einem leuchtenden schwarzen Loch anstelle der Null",
+    'plus2048.pageDesc': "Ein ruhiges, handgebautes 2048-Denkspiel mit Wänden, Löchern und Portalen. Keine Werbung, kein Timer, kein Tracking. Nur Strategie und visuelle Stille.",
+    'plus2048.heroImgAlt': "abayo 2048: die Zahl 2048 mit einem leuchtenden schwarzen Loch anstelle der Null",
 
     'plus2048.title': "abayo 2048",
     'plus2048.intro': "<strong>Das bekannte Wisch-und-Verschmelz-Spiel, als handgebautes Denkspiel.</strong> Du schiebst alle Kacheln gleichzeitig, verschmilzt gleiche Zahlen und versuchst, das Ziel des Levels zu erreichen. Diesmal liegen aber Wände, Löcher und Portale im Weg. Kein Timer, keine täglichen Serien, keine Pop-ups und keine Werbung. Nur du, das Raster und ein ruhiges Design mit tiefschwarzem Dunkelmodus.",
@@ -780,17 +780,17 @@ export const ui = {
     'plus2048.faq_4_q': "Ist wirklich jedes Level lösbar, trotz zufälliger Kacheln?",
     'plus2048.faq_4_a': "Ja. Ein Solver hat jedes Level mit hunderten verschiedenen Zufallsfolgen durchgespielt. Nur Layouts, die dabei lösbar bleiben, haben es ins Spiel geschafft.",
     'plus2048.faq_5_q': "Brauche ich ein Konto oder eine Internetverbindung?",
-    'plus2048.faq_5_a': "Nein. <b>abayo 2048</b> funktioniert komplett offline, ohne Konto und ohne Tracking. Selbst zum Teilen einer Herausforderung brauchst du kein Konto – Level und Zufall stecken direkt im Link.",
+    'plus2048.faq_5_a': "Nein. <b>abayo 2048</b> funktioniert komplett offline, ohne Konto und ohne Tracking. Selbst zum Teilen einer Herausforderung brauchst du kein Konto, denn Level und Zufall stecken direkt im Link.",
     'plus2048.faq_6_q': "Gibt es abayo 2048 auch für das iPhone?",
     'plus2048.faq_6_a': "Fast. Die Android-Version ist bei Google Play erschienen, die iOS-Version wird gerade von Apple geprüft. Bis sie im App Store erscheint, kannst du die öffentliche Beta auf iPhone und iPad über TestFlight spielen.",
 
     // abayo 2048 – Herausforderung
     'plus2048.challenge_pageTitle': "Herausforderung | abayo 2048",
-    'plus2048.challenge_pageDesc': "Du wurdest in abayo 2048 herausgefordert. Gleiches Level, gleicher Zufall – schaffst du es in weniger Zügen?",
+    'plus2048.challenge_pageDesc': "Du wurdest in abayo 2048 herausgefordert. Gleiches Level, gleicher Zufall. Schaffst du es in weniger Zügen?",
     'plus2048.challenge_title': "Du wurdest herausgefordert!",
     'plus2048.challenge_fromUnknown': "Jemand hat dich in abayo 2048 herausgefordert.",
     'plus2048.challenge_fromNamed': "{name} hat dich in abayo 2048 herausgefordert.",
-    'plus2048.challenge_intro': "Gleiches Level, gleicher Zufall – schaffst du es in weniger Zügen?",
+    'plus2048.challenge_intro': "Gleiches Level, gleicher Zufall. Schaffst du es in weniger Zügen?",
     'plus2048.challenge_codeTitle': "App schon installiert?",
     'plus2048.challenge_codeIntro': "Öffne <strong>Herausforderungen → Code eingeben</strong> und füge diesen Code ein:",
     'plus2048.challenge_copyBtn': "Code kopieren",
