@@ -11,7 +11,7 @@ Wenn wir darüber sprechen, warum das Anfangen so schwerfällt, landen wir fast 
 
 Doch darunter liegt eine Ebene, die neurodivergente Menschen sofort spüren, selbst wenn sie sich schwer in Worte fassen lässt: **die sensorische Umgebung.**
 
-Manchmal schiebst du eine Aufgabe gar nicht auf, weil sie inhaltlich zu schwer ist. Du schiebst sie auf, weil der Raum um dich herum, und vor allem auf deinen Bildschirmen, ohnehin schon zu hell, zu laut und zu unruhig ist.
+Manchmal ist die Aufgabe selbst gar nicht das Problem. Aber der Raum um dich herum, und vor allem auf deinen Bildschirmen, ist ohnehin schon zu hell, zu laut und zu unruhig, um damit anzufangen.
 
 ## Warum Reizüberflutung das Anfangen blockiert
 
@@ -27,12 +27,15 @@ Genau deshalb suchen so viele Menschen instinktiv nach *gemütlichen Lern- oder 
 
 Nicht jeder „ästhetische“ Hintergrund hilft tatsächlich beim Fokussieren. Viele beliebte Lo-Fi-Streams wirken zehn Sekunden lang gemütlich und werden dann doch zur nächsten Reizquelle: durchlaufende Chat-Fenster, schnelle Schnitte, grelle Neon-Farbwechsel oder Klangschleifen, in denen alle zweiundzwanzig Sekunden exakt derselbe Vogel ruft und reizempfindliche Menschen irgendwann wahnsinnig macht.
 
-Ein wirklich ruhiger sensorischer Anker funktioniert viel leiser:
+Ein wirklich ruhiger sensorischer Anker folgt viel leiseren Regeln.
 
-* **Vorhersehbarkeit statt Abwechslung:** Das Nervensystem entspannt sich, wenn es spürt, dass nichts plötzlich passiert. Ein fester Bildausschnitt ohne Kamerafahrten, Zooms oder harte Schnitte lässt den Blick zur Ruhe kommen.
-* **Warmes, begrenztes Licht:** Eine einzelne sanfte Schreibtischlampe vor dunklen, matten Flächen vermittelt Geborgenheit und Fokus, statt die Augen mit grellem Weiß zu blenden.
-* **Langsame, organische Bewegung:** Leiser Regen an der Fensterscheibe, feiner Dampf über einer Tasse oder dunkle Hügel, die vor einem Nachtzug-Fenster vorbeiziehen, geben genau so viel Lebendigkeit, dass man sich begleitet fühlt, ohne den Blick von der eigenen Arbeit wegzuziehen.
-* **Gleichmäßige Klangflächen:** Sanfter Regen oder warmes braunes Rauschen legen sich wie eine weiche Decke über plötzliche Alltagsgeräusche, ohne selbst Aufmerksamkeit zu fordern.
+Das Nervensystem entspannt sich, wenn es spürt, dass nichts plötzlich passiert, deshalb zählt Vorhersehbarkeit mehr als Abwechslung. Ein fester Bildausschnitt ohne Kamerafahrten, Zooms oder harte Schnitte lässt den Blick zur Ruhe kommen.
+
+Das Licht sollte warm und begrenzt sein. Eine einzelne sanfte Schreibtischlampe vor dunklen, matten Flächen vermittelt Geborgenheit und Fokus, statt die Augen mit grellem Weiß zu blenden.
+
+Bewegung wirkt am besten, wenn sie langsam und organisch ist. Leiser Regen an der Fensterscheibe, feiner Dampf über einer Tasse oder dunkle Hügel, die vor einem Nachtzug-Fenster vorbeiziehen, geben genau so viel Lebendigkeit, dass man sich begleitet fühlt, ohne den Blick von der eigenen Arbeit wegzuziehen.
+
+Beim Klang gilt dasselbe: gleichmäßige Klangflächen wie sanfter Regen oder warmes braunes Rauschen legen sich wie eine weiche Decke über plötzliche Alltagsgeräusche, ohne selbst Aufmerksamkeit zu fordern.
 
 > Eine ruhige Umgebung zwingt dich nicht zur Konzentration. Sie sendet dem Nervensystem ein leises Signal: *Hier bist du sicher. Du musst jetzt nichts überstürzen.*
 
@@ -42,13 +45,17 @@ Sobald diese Grundspannung auch nur ein kleines Stück nachlässt, fühlt sich d
 
 Als ich angefangen habe, die illustrierten Räume für [neben](/de/neben) zu entwerfen, stand eine Regel über allem: **Jedes Detail muss zur Ruhe beitragen, keines darf um Aufmerksamkeit betteln.**
 
-Schaut man sich die Regenhütte an, den ersten Rückzugsort in **neben**, merkt man sofort, wie viel bewusste Zurückhaltung darin steckt:
+Schaut man sich die Regenhütte an, den ersten Rückzugsort in **neben**, merkt man sofort, wie viel bewusste Zurückhaltung darin steckt.
 
-* **Keine Kamerafahrten:** Der Bildausschnitt bleibt ruhig und fest. Bewegung entsteht nur dort, wo sie natürlich hingehört: Tropfen an der Scheibe, das kaum merkliche Atmen des Lampenlichts, Dampf über der Tasse und ein Fuchs, der still neben dir liest und schreibt.
-* **Ein dunkles, aufgeräumtes oberes Drittel:** Der obere Bereich jeder Szene bleibt bewusst dunkel und frei, damit dezente Bedienelemente nie mit dem Licht oder deinem Begleiter kollidieren.
-* **Klänge für empfindliche Ohren:** Sanfter Regen, das leise Rattern des Nachtzugs, Wellen im Hafen, Bergwind, das Brummen des Schiffsantriebs oder braunes Rauschen: Jede Ebene hat ihren eigenen Regler, mischt sich mit deiner Musik oder deinen Podcasts und verzichtet bewusst auf auffällige Einzelrufe in kurzen Schleifen. Selbst wenn dein Begleiter trinkt oder einen Snack isst, bleibt es standardmäßig lautlos, ganz ohne Schlürfen, Kauen oder Schmatzen.
-* **Nichts verändert sich ungefragt:** Über deine Fokus-Minuten hinweg wachsen kleine Details in den Raum: ein Globus im Regal, ein Kräuterbündel, eine warme Lichterkette oder eine schlafende Katze, die auf dem Bücherregal leise schnurrt. Aber nichts taucht ohne dein Zutun plötzlich auf. Nach dem Ausklang zeigt ein sanftes Glühwürmchen auf Neues, und du entscheidest selbst, ob du es platzierst oder den Raum schlicht lässt. Gerade für autistische und reizempfindliche Menschen ist diese Verlässlichkeit entscheidend.
-* **Rücksicht auf „Bewegung reduzieren“:** Ist auf deinem Gerät die Systemeinstellung zur Bewegungsreduktion aktiv, übernimmt **neben** das automatisch: Partikel ruhen, und Bewegungen bleiben auf ein Minimum reduziert.
+Die Kamera bewegt sich nie. Der Bildausschnitt bleibt ruhig und fest, und Bewegung entsteht nur dort, wo sie natürlich hingehört: Tropfen an der Scheibe, das kaum merkliche Atmen des Lampenlichts, Dampf über der Tasse und ein Fuchs, der still neben dir liest und schreibt.
+
+Das obere Drittel jeder Szene bleibt bewusst dunkel und frei, damit dezente Bedienelemente nie mit dem Licht oder deinem Begleiter kollidieren.
+
+Die Klänge sind für empfindliche Ohren gemacht: sanfter Regen, das leise Rattern des Nachtzugs, Wellen im Hafen, Bergwind, das Brummen des Schiffsantriebs oder braunes Rauschen. Jede Ebene hat ihren eigenen Regler, mischt sich mit deiner Musik oder deinen Podcasts und verzichtet bewusst auf auffällige Einzelrufe in kurzen Schleifen. Selbst wenn dein Begleiter trinkt oder einen Snack isst, bleibt es standardmäßig lautlos, also ohne Schlürfen, Kauen oder Schmatzen.
+
+Nichts verändert sich ungefragt. Über deine Fokus-Minuten hinweg wachsen kleine Details in den Raum: ein Globus im Regal, ein Kräuterbündel, eine warme Lichterkette oder eine schlafende Katze, die auf dem Bücherregal leise schnurrt. Aber nichts taucht ohne dein Zutun plötzlich auf. Nach dem Ausklang zeigt ein sanftes Glühwürmchen auf Neues, und du entscheidest selbst, ob du es platzierst oder den Raum schlicht lässt. Gerade für autistische und reizempfindliche Menschen ist diese Verlässlichkeit entscheidend.
+
+Ist auf deinem Gerät die Systemeinstellung zur Bewegungsreduktion aktiv („Bewegung reduzieren“), übernimmt **neben** das automatisch: Partikel ruhen, und Bewegungen bleiben auf ein Minimum reduziert.
 
 Auch die Wahl des Raums wird schnell zu einem vertrauten Ritual, ob geschützte Regenhütte, ruhiges Nachtzug-Abteil, Hafenbüro zur blauen Stunde, Bergwetterstation oder Captain's Study zwischen den Sternen, und weitere Rückzugsorte sind in Arbeit. Du stellst dein Handy neben den Laptop, das warme Lampenlicht geht an, der Regen setzt leise ein, und dein Kopf erkennt sofort: *Ah, das ist unser ruhiger Ort.*
 
