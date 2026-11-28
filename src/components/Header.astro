@@ -1,6 +1,7 @@
 ---
 import LangToggle from './LangToggle.astro';
 import ThemeToggle from './ThemeToggle.astro';
+import ButtonIcon from './ButtonIcon.astro';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
 
 export interface Props {
@@ -22,7 +23,7 @@ const isOnBlogIndex = Astro.url.pathname.replace(/\/?$/, '/') === blogUrl;
       </a>
     )}
     <a href={blogUrl} class="blog-btn" aria-label={t('blog.title')} aria-current={isOnBlogIndex ? 'page' : undefined}>
-      <span aria-hidden="true">📝</span> <span class="blog-btn-label">{t('blog.title')}</span>
+      <ButtonIcon name="pen" /> <span class="blog-btn-label">{t('blog.title')}</span>
     </a>
   </nav>
   <div class="control-group">

@@ -1,11 +1,12 @@
 ---
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
+import ButtonIcon from './ButtonIcon.astro';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 ---
 <button id="theme-btn" class="control-btn" aria-label="Erscheinungsbild anpassen">
-  <span class="icon-light">☀️</span><span class="icon-dark">🌙</span> <span class="theme-btn-label">{t('themeBtnText')}</span>
+  <ButtonIcon name="sun" class="icon-light" /><ButtonIcon name="moon" class="icon-dark" /> <span class="theme-btn-label">{t('themeBtnText')}</span>
 </button>
 
 <script is:inline>
@@ -29,8 +30,8 @@ const t = useTranslations(lang);
 </script>
 
 <style>
-  :global([data-theme="light"]) .icon-dark { display: none; }
-  :global([data-theme="dark"]) .icon-light { display: none; }
+  :global([data-theme="light"] .icon-dark) { display: none; }
+  :global([data-theme="dark"] .icon-light) { display: none; }
 
   .control-btn {
     background-color: var(--card-bg);
