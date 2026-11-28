@@ -63,7 +63,7 @@ export const ui = {
     'calm.privacy.url': "calm-color-reveal/privacy-policy",
 
     'calm.mechTitle': "7 Ways to Reveal a Picture",
-    'calm.mechIntro': "Each picture starts in soft grey. Your child taps or swipes, and the colors come back piece by piece. There are no wrong moves and nothing to lose.",
+    'calm.mechIntro': "Each picture starts in soft gray. Your child taps or swipes, and the colors come back piece by piece. There are no wrong moves and nothing to lose.",
     'calm.mech1Title': "Watercolor",
     'calm.mech1Desc': "The color spreads softly from where your child touches, like paint on wet paper.",
     'calm.mech2Title': "Vertical Stripes",
@@ -86,8 +86,8 @@ export const ui = {
     'calm.safe_p3': "Your own photos can become levels too, for example of a pet or a favorite toy. The first three photos are free, and they never leave your device.",
     'calm.safe_p4': "The app has no ads and works offline, which makes it a good companion on car rides or flights. Settings and purchases sit behind a parental gate, so little hands can't change anything by accident.",
 
-    'calm.ctaTitle': "Ready to see what's hiding?",
-    'calm.ctaDesc': "Calm Color Reveal is available now. Download today, try the first two worlds for free and start your relaxing coloring adventure!",
+    'calm.ctaTitle': "A gray picture is waiting for its colors",
+    'calm.ctaDesc': "Calm Color Reveal is available for Android and iOS. The first two worlds are free to try.",
     'calm.appStoreLink': "https://apps.apple.com/us/app/calming-reveal-quiet-retreat/id6825036227",
 
 
@@ -146,8 +146,8 @@ export const ui = {
     'nalua.p_3': "nalua is and will stay <strong>completely free</strong>. If it helps you, you can support me with a pay-what-you-want donation. There is no paywall, and nothing gets locked away.",
     'nalua.privacy.url': "nalua/privacy-policy",
 
-    'nalua.ctaTitle': "Ready to feel your breath?",
-    'nalua.ctaDesc': "nalua is available now. Download today and experience deep relaxation!",
+    'nalua.ctaTitle': "Phone in hand, eyes closed",
+    'nalua.ctaDesc': "nalua is free for Android and iOS. One tap, and the first breath begins.",
 
     'nalua.appStoreLink': "https://apps.apple.com/us/app/nalua-calming-breathwork/id6777740916",
     'nalua.only_eu.badge.url': "https://only-eu.eu/en/categories/health-software/nalua?ref=badge",
@@ -161,13 +161,13 @@ export const ui = {
     'nalua.faq_3_q': "How does the app work if I never look at the screen?",
     'nalua.faq_3_a': "The app uses gentle, organic vibrations to simulate the expansion of your lungs. You can simply hold your phone, close your eyes, and feel your breathing rhythm without any visual distractions.",
     'nalua.faq_4_q': "What breathing exercises does nalua offer?",
-    'nalua.faq_4_a': "Instead of overwhelming you with complex settings, <em>nalua</em> features a simple swipe carousel with four proven breathing rhythms:<br><br><ul><li><strong>Box Breathing:</strong> The classic technique for quick focus and grounding.</li><li><strong>Coherent Breathing (5-5):</strong> A balanced rhythm to calm the autonomic nervous system.</li><li><strong>Vagus Breathing (4-6):</strong> An extended exhale that specifically activates the parasympathetic state (rest and digest).</li><li><strong>Gentle 4-4-8 Breathing:</strong> A custom variant of the 4-7-8 technique adapted for ME/CFS. It maintains the calming effect while avoiding air hunger.</li></ul>",
+    'nalua.faq_4_a': "<em>nalua</em> keeps it simple: a swipe carousel with four breathing rhythms, no settings to dig through. Box breathing is the classic for quick focus and grounding. Coherent breathing (5-5) is an even rhythm that calms the nervous system. Vagus breathing (4-6) lengthens the exhale and helps your body shift into rest. Gentle 4-4-8 breathing is a variant of the 4-7-8 technique adapted for ME/CFS, keeping the calming effect while avoiding air hunger.",
     'nalua.faq_5_q': "Do I need to create an account or go through a complex setup?",
     'nalua.faq_5_a': "No. nalua is completely free of accounts and complex settings. There is not even a permission prompt: your breathing keeps running and vibrating seamlessly in the background while your screen is locked. Just open the app and find your rhythm with a single tap.",
     'nalua.faq_6_q': "Why are there no streaks, levels, or goals?",
     'nalua.faq_6_a': "Classic health apps often rely on gamification to keep users hooked. I believe that someone who is acutely overstimulated or trying to regulate their nervous system doesn't need the added pressure of maintaining a 300-day streak or dealing with notifications. <em>nalua</em> is a digital retreat. There are no goals to achieve. You open the app, breathe, and close it again, completely guilt-free.",
     'nalua.faq_7_q': "Does the app really run endlessly?",
-    'nalua.faq_7_a': "Almost. If you prefer a fixed length, you can choose 5, 10 or 15 minutes – there is never a visible countdown. In endless mode, <em>nalua</em> runs continuously for a full hour. This gives you all the time you need to ease out of sensory overload or gently drift off to sleep. After 60 minutes, the app gracefully fades out the haptic feedback to save your battery and keep your environment quiet. If you want to keep breathing, a single tap resumes the rhythm immediately.",
+    'nalua.faq_7_a': "Almost. If you prefer a fixed length, you can choose 5, 10 or 15 minutes, and there is never a visible countdown. In endless mode, <em>nalua</em> runs continuously for a full hour. This gives you all the time you need to ease out of sensory overload or gently drift off to sleep. After 60 minutes, the app gracefully fades out the haptic feedback to save your battery and keep your environment quiet. If you want to keep breathing, a single tap resumes the rhythm immediately.",
     'nalua.faq_8_q': "What happens to my data?",
     'nalua.faq_8_a': "Absolutely nothing. <em>nalua</em> requires no account, skips the onboarding process, and includes zero trackers. The app runs 100% offline on your device. Your breath and your nervous system belong to you, and your data never leaves your phone.",
     'nalua.faq_9_q': "Is nalua really free, or are there hidden subscriptions?",
@@ -256,9 +256,9 @@ export const ui = {
     'neben.p_5_1': "neben has no account, no tracking, no analytics and no ads, and it works completely offline.",
     'neben.p_5_2': "The rainy cabin, the fox, rain and brown noise, sessions up to 30 minutes and your first unlocks are free for good. A single one-time purchase unlocks everything else: every other retreat and companion, longer and open-ended sessions, and everything that grows into your retreat, including the retreats and companions still to come. There is no subscription.",
 
-    'neben.ctaTitle': "Ready to focus beside a calm companion?",
+    'neben.ctaTitle': "Your companion is already at its desk",
     'neben.appStoreLink': "https://apps.apple.com/us/app/neben-body-doubling-focus/id6834490734",
-    'neben.ctaDesc': "neben is available now for Android and iOS. No account, no sign-up: install it, place your phone beside you and start focusing.",
+    'neben.ctaDesc': "neben is available for Android and iOS. No account, no sign-up: install it, put your phone next to you and start whenever you're ready.",
 
     'neben.faq_title': "FAQ",
     'neben.faq_1_q': "What is body doubling?",
@@ -276,16 +276,16 @@ export const ui = {
     'neben.faq_7_q': "Where can I get neben?",
     'neben.faq_7_a': "neben is available for Android on Google Play and for iPhone and iPad in the App Store. Feedback is very welcome.",
     'yurua.appStoreLink': "https://apps.apple.com/us/app/yurua-decide-with-ease/id6805198734",
-    'yurua.ctaTitle': "Ready to decide without pressure?",
-    'yurua.ctaDesc': "yurua is available now for Android and iOS. Having yurua on your phone means your digital retreat is always ready for your next difficult choice.",
+    'yurua.ctaTitle': "One decision less to carry",
+    'yurua.ctaDesc': "yurua is free for Android and iOS, and it stays on your phone for the next time a choice feels too big.",
 
     'yurua.faq_title': "FAQ",
     'yurua.faq_1_q': "What is yurua and who is it for?",
-    'yurua.faq_1_a': "<b>yurua</b> is a calm decision maker and random picker for everyday choices. It is built for neurodivergent people – ADHD, autism, AuDHD, PDA – and for anyone who gets stuck when too many options, demands or decisions arrive at once.",
+    'yurua.faq_1_a': "<b>yurua</b> is a calm decision maker and random picker for everyday choices. It is built for neurodivergent people with ADHD, autism, AuDHD or PDA, and for anyone who gets stuck when too many options, demands or decisions arrive at once.",
     'yurua.faq_2_q': "How is yurua different from a decision wheel?",
     'yurua.faq_2_a': "Decision wheels are loud, flashy and built like a casino game. <b>yurua</b> uses soft fades instead of spinning animations, never rushes you and always lets you veto a suggestion with a single tap. For long lists, it helps you narrow things down step by step instead of leaving everything to chance.",
     'yurua.faq_3_q': "Does yurua ask me how I feel?",
-    'yurua.faq_3_a': "No. Many people find it hard to name their feelings, especially during overwhelm. yurua only asks simple, factual questions – like whether you prefer something familiar or something new, or how much effort it may take.",
+    'yurua.faq_3_a': "No. Many people find it hard to name their feelings, especially during overwhelm. yurua only asks simple, factual questions, like whether you prefer something familiar or something new, or how much effort it may take.",
     'yurua.faq_4_q': "Is yurua really free?",
     'yurua.faq_4_a': "Yes. Every feature is free, without ads, subscriptions or paywalls. If you want to, you can support the development with a voluntary one-time donation in the app.",
     'yurua.faq_5_q': "Can I use yurua for big or medical decisions?",
@@ -310,8 +310,8 @@ export const ui = {
     'koushi.p_2_1': "You start with 20 free levels. The daily puzzles of the last seven days and all color themes are always free as well.",
     'koushi.p_2_2': "A single one-time purchase unlocks all current and future level packs and the full archive of past daily puzzles.",
 
-    'koushi.ctaTitle': 'Ready for pure cognitive flow?',
-    'koushi.ctaDesc': 'koushi is available now. Download today and step into the most peaceful puzzle experience!',
+    'koushi.ctaTitle': "A blank grid and all the time you need",
+    'koushi.ctaDesc': "koushi is available for Android and iOS. The first 20 levels and the daily puzzles of the last week are free.",
     'koushi.appStoreLink': "https://apps.apple.com/us/app/koushi-word-fill-in-puzzles/id6789676290",
 
     'koushi.faq_title': "FAQ",
@@ -328,7 +328,7 @@ export const ui = {
     'koushi.faq_4_a': "I believe games should respect your time and mental health. Creating a daily streak often leads to FOMO (Fear of Missing Out) and artificial pressure. With <b>koushi</b>, you can solve the free daily puzzle, take a few days off, and catch up on the puzzles of the last 7 days whenever you feel like it, completely guilt-free. With Premium, the complete archive of past puzzles is open to you.",
 
     'koushi.faq_5_q': "Is koushi really free, or are there hidden subscriptions?",
-    'koushi.faq_5_a': "There are zero subscriptions and zero ads. For free, you get a 20-level starter pack, the daily puzzles of the last 7 days and all color themes. If you want more, a single one-time Premium purchase unlocks all current and future level packs and the complete daily puzzle archive. No single packs, no dark patterns – and it supports this solo developer project.",
+    'koushi.faq_5_a': "There are zero subscriptions and zero ads. For free, you get a 20-level starter pack, the daily puzzles of the last 7 days and all color themes. If you want more, a single one-time Premium purchase unlocks all current and future level packs and the complete daily puzzle archive. There are no single packs and no dark patterns, and your purchase supports a one-person project.",
 
     'koushi.faq_6_q': "Do I need an account or an internet connection to play?",
     'koushi.faq_6_a': "No. <b>koushi</b> works 100% offline. You don't need to create an account, there are no trackers, and I collect absolutely no personal data. Your progress stays locally on your device, making it a perfectly safe environment for the whole family.",
@@ -364,8 +364,8 @@ export const ui = {
     'plus2048.p_4_1': "That includes the full campaign: all ten chapters with 40 more levels of capacity holes, filter holes, brake fields, portals, wandering and sated holes, fading and jumping walls. The Lab adds 110 handcrafted expert levels in eleven chapters with wall mazes, wandering holes, portal networks and unusual board shapes.",
     'plus2048.p_4_2': "The Void is an endless mode on 4×4, 5×5 or 6×6 boards where obstacles appear and vanish again: quiet, with walls, or as an abyss full of holes. On top of that you get the Time Traveler for unlimited undo and redo, a tactical preview of the next tile, and four extra color themes, each in light and dark.",
 
-    'plus2048.ctaTitle': "Ready for a maze of numbers?",
-    'plus2048.ctaDesc': "abayo 2048 is now available on Google Play. Start with two free chapters and the classic mode today.",
+    'plus2048.ctaTitle': "Fifty levels, one grid, no hurry",
+    'plus2048.ctaDesc': "abayo 2048 is available on Google Play. The first two chapters and the classic mode are free.",
     'plus2048.iosPending': "On iPhone or iPad? The App Store version is still waiting for Apple's review. Until then, you can play the public beta via TestFlight.",
 
     'plus2048.faq_title': "FAQ",
@@ -378,7 +378,7 @@ export const ui = {
     'plus2048.faq_4_q': "Can every level really be solved, despite random spawns?",
     'plus2048.faq_4_a': "Yes. Every level was played by a solver with hundreds of different random spawn sequences. Only layouts that stay solvable made it into the game.",
     'plus2048.faq_5_q': "Do I need an account or an internet connection?",
-    'plus2048.faq_5_a': "No. <b>abayo 2048</b> works completely offline, without an account and without tracking. Even sharing a challenge needs no account – the level and its random spawns are encoded in the link itself.",
+    'plus2048.faq_5_a': "No. <b>abayo 2048</b> works completely offline, without an account and without tracking. Even sharing a challenge needs no account, because the level and its random spawns are encoded in the link itself.",
     'plus2048.faq_6_q': "Is abayo 2048 available for iPhone?",
     'plus2048.faq_6_a': "Almost. The Android version is out on Google Play, the iOS version is currently in Apple's review. Until it appears in the App Store, you can play the public beta on iPhone and iPad via TestFlight.",
 
@@ -488,8 +488,8 @@ export const ui = {
     'calm.safe_p3': "Auch eure eigenen Fotos können zu Leveln werden, zum Beispiel vom Haustier oder vom Lieblingsspielzeug. Die ersten drei Fotos sind kostenlos, und sie verlassen nie euer Gerät.",
     'calm.safe_p4': "Die App hat keine Werbung und funktioniert offline, ideal für lange Autofahrten oder Flüge. Einstellungen und Käufe liegen hinter einer Elternsperre, damit kleine Hände nichts aus Versehen ändern.",
 
-    'calm.ctaTitle': "Bereit für ein farbenfrohes Abenteuer?",
-    'calm.ctaDesc': "Calm Color Reveal ist ab sofort verfügbar. Lade es dir jetzt herunter, teste die ersten beiden Welten gratis und entdecke den entspanntesten Malspaß!",
+    'calm.ctaTitle': "Ein graues Bild wartet auf seine Farben",
+    'calm.ctaDesc': "Calm Color Reveal gibt es für Android und iOS. Die ersten beiden Welten kannst du kostenlos ausprobieren.",
     'calm.appStoreLink': "https://apps.apple.com/de/app/calm-reveal-sanfte-harmonie/id6825036227",
 
 
@@ -548,8 +548,8 @@ export const ui = {
     'nalua.p_3': "nalua ist und bleibt <strong>komplett kostenlos</strong>. Wenn dir die App hilft, kannst du mich mit einer Spende in selbst gewählter Höhe unterstützen. Es gibt keine Paywall, und nichts wird weggesperrt.",
     'nalua.privacy.url': "nalua/datenschutz",
 
-    'nalua.ctaTitle': "Bereit deinen Atem zu spüren?",
-    'nalua.ctaDesc': "nalua ist ab sofort verfügbar. Lade es dir jetzt herunter und erlebe Tiefenentspannung!",
+    'nalua.ctaTitle': "Handy in die Hand, Augen zu",
+    'nalua.ctaDesc': "nalua gibt es kostenlos für Android und iOS. Ein Tippen, und der erste Atemzug beginnt.",
 
     'nalua.appStoreLink': "https://apps.apple.com/de/app/nalua-calming-breathwork/id6777740916",
     'nalua.only_eu.badge.url': "https://only-eu.eu/kategorien/gesundheit-software/nalua?ref=badge",
@@ -563,7 +563,7 @@ export const ui = {
     'nalua.faq_3_q': "Wie funktioniert die App, wenn ich nicht auf den Bildschirm schaue?",
     'nalua.faq_3_a': "Die App arbeitet mit sanften, organischen Vibrationen, welche die Ausdehnung der Lunge simulieren. Du kannst dein Telefon einfach halten, die Augen schließen und deinen Atemrhythmus spüren, ohne visuell abgelenkt zu werden.",
     'nalua.faq_4_q': "Welche Atemübungen bietet nalua an?",
-    'nalua.faq_4_a': "Anstatt dich mit komplexen Einstellungen zu überfordern, bietet <em>nalua</em> ein simples Swipe-Karussell mit vier bewährten Atemrhythmen:<br><br><ul><li><strong>Box-Atmung:</strong> Der Klassiker zur schnellen Fokussierung.</li><li><strong>Kohärentes Atmen (5-5):</strong> Ein ausbalancierter Rhythmus, um das Nervensystem zu beruhigen.</li><li><strong>Vagus-Atmung (4-6):</strong> Eine verlängerte Ausatmung, die gezielt den Parasympathikus aktiviert.</li><li><strong>Sanfte 4-4-8-Atmung:</strong> Eine speziell für ME/CFS angepasste Variante der 4-7-8-Technik, die den beruhigenden Effekt beibehält, aber Luftnot (Air Hunger) vermeidet.</li></ul>",
+    'nalua.faq_4_a': "<em>nalua</em> hält es einfach: ein Swipe-Karussell mit vier Atemrhythmen, ohne Einstellungen, durch die du dich kämpfen musst. Die Box-Atmung ist der Klassiker, um schnell zur Ruhe und in den Fokus zu kommen. Kohärentes Atmen (5-5) ist ein gleichmäßiger Rhythmus, der das Nervensystem beruhigt. Bei der Vagus-Atmung (4-6) atmest du länger aus, das hilft deinem Körper, in die Ruhe umzuschalten. Die sanfte 4-4-8-Atmung ist eine für ME/CFS angepasste Variante der 4-7-8-Technik, die beruhigt, ohne Luftnot auszulösen.",
     'nalua.faq_5_q': "Muss ich ein Konto erstellen oder Einstellungen vornehmen?",
     'nalua.faq_5_a': "Nein. nalua verzichtet komplett auf Accounts und komplexe Einstellungen. Es gibt nicht einmal eine Berechtigungsabfrage: Deine Atemübungen (inklusive der Vibrationen) laufen nahtlos im Hintergrund weiter, wenn du deinen Bildschirm sperrst. Öffne einfach die App und starte deine Lieblings-Atemübung mit einem einzigen Tippen.",
     'nalua.faq_6_q': "Warum gibt es keine Streaks, Level oder Ziele?",
@@ -658,9 +658,9 @@ export const ui = {
     'neben.p_5_1': "neben hat kein Konto, kein Tracking, keine Analyse und keine Werbung und funktioniert komplett offline.",
     'neben.p_5_2': "Die Regenhütte, der Fuchs, Regen und braunes Rauschen, Sessions bis 30 Minuten und deine ersten Freischaltungen sind dauerhaft kostenlos. Ein einziger Einmalkauf schaltet alles andere frei: alle weiteren Rückzugsorte und Begleiter, längere und offene Sessions und alles, was in deinen Rückzugsort wächst, auch die Rückzugsorte und Begleiter, die noch kommen. Ein Abo gibt es nicht.",
 
-    'neben.ctaTitle': "Bereit, neben einem ruhigen Begleiter zu fokussieren?",
+    'neben.ctaTitle': "Dein Begleiter sitzt schon am Schreibtisch",
     'neben.appStoreLink': "https://apps.apple.com/de/app/neben-body-doubling-fokus/id6834490734",
-    'neben.ctaDesc': "neben ist ab sofort für Android und iOS verfügbar. Kein Konto, keine Anmeldung: installieren, Smartphone neben dich legen und loslegen.",
+    'neben.ctaDesc': "neben gibt es für Android und iOS. Kein Konto, keine Anmeldung: installieren, Handy neben dich legen und anfangen, wann immer du bereit bist.",
 
     'neben.faq_title': "FAQ",
     'neben.faq_1_q': "Was ist Body Doubling?",
@@ -678,8 +678,8 @@ export const ui = {
     'neben.faq_7_q': "Wo bekomme ich neben?",
     'neben.faq_7_a': "neben gibt es für Android bei Google Play und für iPhone und iPad im App Store. Feedback ist sehr willkommen.",
     'yurua.appStoreLink': "https://apps.apple.com/de/app/yurua-entspannt-entscheiden/id6805198734",
-    'yurua.ctaTitle': "Bereit für entspannte Entscheidungen?",
-    'yurua.ctaDesc': "yurua ist ab sofort für Android und iOS verfügbar. Wenn du yurua auf deinem Smartphone hast, ist dein digitaler Rückzugsort für die nächste schwere Entscheidung immer bereit.",
+    'yurua.ctaTitle': "Eine Entscheidung weniger, die du tragen musst",
+    'yurua.ctaDesc': "yurua gibt es kostenlos für Android und iOS. Die App bleibt auf deinem Handy, bis sich die nächste Wahl zu groß anfühlt.",
 
     'yurua.faq_title': "FAQ",
     'yurua.faq_1_q': "Was ist yurua und für wen ist die App gedacht?",
@@ -712,8 +712,8 @@ export const ui = {
     'koushi.p_2_1': "Du startest mit 20 kostenlosen Levels. Die Tagesrätsel der letzten sieben Tage und alle Farbthemen sind ebenfalls immer kostenlos.",
     'koushi.p_2_2': "Ein einziger Einmalkauf schaltet alle aktuellen und zukünftigen Level-Pakete und das komplette Archiv vergangener Tagesrätsel frei.",
 
-    'koushi.ctaTitle': 'Bereit für puren kognitiven Flow?',
-    'koushi.ctaDesc': 'koushi ist ab sofort verfügbar. Lade es noch heute herunter und tauche in das entspannendste Rätsel-Erlebnis ein!',
+    'koushi.ctaTitle': "Ein leeres Gitter und alle Zeit der Welt",
+    'koushi.ctaDesc': "koushi gibt es für Android und iOS. Die ersten 20 Level und die Tagesrätsel der letzten Woche sind kostenlos.",
     'koushi.appStoreLink': "https://apps.apple.com/de/app/koushi-wort-gitterr%C3%A4tsel/id6789676290",
 
     'koushi.faq_title': "FAQ",
@@ -766,8 +766,8 @@ export const ui = {
     'plus2048.p_4_1': "Dazu gehört die komplette Kampagne: alle zehn Kapitel mit 40 weiteren Levels voller Kapazitäts- und Filter-Löcher, Brems-Felder, Portale, wandernder und satter Löcher, vergänglicher und springender Wände. The Lab bringt 110 knifflige Expertenlevel in elf Kapiteln mit Wand-Labyrinthen, wandernden Löchern, Portalnetzen und ungewöhnlichen Brettformen.",
     'plus2048.p_4_2': "The Void ist ein Endlos-Modus auf 4×4, 5×5 oder 6×6 mit Hindernissen, die auftauchen und wieder verschwinden: still, mit Wänden oder als Abgrund voller Löcher. Dazu kommen der Time-Traveler für unbegrenztes Rückgängig und Wiederholen, die taktische Vorschau auf die nächste Kachel und vier zusätzliche Farbwelten, jeweils hell und dunkel.",
 
-    'plus2048.ctaTitle': "Bereit für ein Labyrinth aus Zahlen?",
-    'plus2048.ctaDesc': "abayo 2048 ist ab sofort bei Google Play verfügbar. Starte noch heute mit zwei kostenlosen Kapiteln und dem klassischen Modus.",
+    'plus2048.ctaTitle': "Fünfzig Level, ein Raster, keine Eile",
+    'plus2048.ctaDesc': "abayo 2048 gibt es bei Google Play. Die ersten beiden Kapitel und der klassische Modus sind kostenlos.",
     'plus2048.iosPending': "Du hast ein iPhone oder iPad? Die App-Store-Version wartet noch auf Apples Prüfung. Bis dahin kannst du die öffentliche Beta über TestFlight spielen.",
 
     'plus2048.faq_title': "FAQ",
