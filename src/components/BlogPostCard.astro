@@ -32,12 +32,15 @@ const { href, title, description, dateText, isDraft, cover, coverAlt } = Astro.p
     flex-direction: column;
     border: 1px solid var(--border-color);
     box-shadow: 0 10px 20px rgba(0,0,0,0.08);
-    transition: transform 0.3s ease;
+    transition: border-color 0.2s ease;
     text-decoration: none;
     color: inherit;
   }
   .blog-card:hover {
-    transform: translateY(-5px);
+    border-color: var(--accent-primary);
+  }
+  .blog-card:hover .blog-card-title {
+    text-decoration: underline;
   }
   .blog-card-img {
     width: 100%;
@@ -65,7 +68,7 @@ const { href, title, description, dateText, isDraft, cover, coverAlt } = Astro.p
     font-size: 1.5em;
     line-height: 1.3;
     margin: 0 0 10px 0;
-    color: var(--accent-primary);
+    color: var(--accent-text);
   }
   .blog-card-desc {
     margin: 0;

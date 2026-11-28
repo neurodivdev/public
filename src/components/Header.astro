@@ -2,6 +2,7 @@
 import LangToggle from './LangToggle.astro';
 import ThemeToggle from './ThemeToggle.astro';
 import Icon from './Icon.astro';
+import Brand from './Brand.astro';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
 
 export interface Props {
@@ -13,16 +14,20 @@ const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const backText = lang === 'de' ? 'Zurück' : 'Back';
 const blogUrl = `/${lang}/${t('blog.url')}/`;
-const isOnBlogIndex = Astro.url.pathname.replace(/\/?$/, '/') === blogUrl;
+const homeUrl = `/${lang}/`;
+const normalizedPath = Astro.url.pathname.replace(/\/?$/, '/');
+const isOnBlogIndex = normalizedPath === blogUrl;
+const isOnHome = normalizedPath === homeUrl;
 ---
 <div class="controls-container">
   <nav class="nav-group">
+    <a href={homeUrl} class="brand-link" aria-current={isOnHome ? 'page' : undefined}><Brand /></a>
     {backUrl && (
-      <a href={backUrl} class="nav-link" aria-label={backText} data-back-link>
-        <span>←</span> <span class="back-text">{backText}</span>
+      <a href={backUrl} class="control-btn" aria-label={backText} data-back-link>
+        <Icon name="arrow-left" /> <span class="back-text">{backText}</span>
       </a>
     )}
-    <a href={blogUrl} class="blog-btn" aria-label={t('blog.title')} aria-current={isOnBlogIndex ? 'page' : undefined}>
+    <a href={blogUrl} class="control-btn" aria-label={t('blog.title')} aria-current={isOnBlogIndex ? 'page' : undefined}>
       <Icon name="pen" /> <span class="blog-btn-label">{t('blog.title')}</span>
     </a>
   </nav>
@@ -65,40 +70,17 @@ const isOnBlogIndex = Astro.url.pathname.replace(/\/?$/, '/') === blogUrl;
   .nav-group {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 10px;
   }
-  .nav-link {
+  .brand-link {
     color: var(--text-color);
-    text-decoration: none;
-    font-weight: bold;
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    transition: color 0.2s ease;
-  }
-  .nav-link:hover {
-    color: var(--accent-primary);
-  }
-  .blog-btn {
-    background-color: var(--card-bg);
-    color: var(--text-color);
-    border: 2px solid var(--accent-primary);
-    border-radius: 50px;
-    padding: 8px 16px;
-    font-size: 1em;
     font-weight: bold;
     text-decoration: none;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    transition: all 0.2s ease;
+    white-space: nowrap;
+    margin-right: 10px;
   }
-  .blog-btn:hover {
-    transform: scale(1.05);
-    border-color: var(--accent-secondary);
-  }
-  .blog-btn[aria-current="page"] {
-    color: var(--accent-primary);
+  .brand-link:hover {
+    color: var(--accent-text);
   }
   .control-group {
     display: flex;
@@ -107,33 +89,42 @@ const isOnBlogIndex = Astro.url.pathname.replace(/\/?$/, '/') === blogUrl;
   }
   @media (max-width: 400px) {
     .nav-group {
-      gap: 10px;
-    }
-    .blog-btn {
-      padding: 6px 10px;
-      gap: 4px;
+      gap: 6px;
     }
     .control-group {
       gap: 6px;
     }
-    .control-group :global(.control-btn) {
+    .controls-container :global(.control-btn) {
       padding: 6px 10px;
       gap: 4px;
     }
   }
-  @media (max-width: 440px) {
-    .back-text {
+  @media (max-width: 599px) {
+    .controls-container {
+      padding: 16px 16px 0 16px;
+    }
+    .brand-link {
+      margin-right: 4px;
+    }
+    .back-text, .blog-btn-label {
       display: none;
     }
   }
-  @media (max-width: 400px) {
+  @media (max-width: 599px) {
     .control-group :global(.theme-btn-label) {
       display: none;
     }
   }
   @media (max-width: 340px) {
-    .blog-btn-label {
+    .control-group :global(#lang-btn .button-icon) {
       display: none;
+    }
+    .brand-link {
+      margin-right: 0;
+      font-size: 0.9em;
+    }
+    .controls-container :global(.control-btn) {
+      padding: 6px 8px;
     }
   }
   @media (max-width: 300px) {
