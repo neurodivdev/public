@@ -3,11 +3,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import AppCard from '../../components/AppCard.astro';
 import PageDocument from '../../components/PageDocument.astro';
 import ValueBadge from '../../components/ValueBadge.astro';
-import HeroBanner from '../../components/HeroBanner.astro';
+import BrandHero from '../../components/BrandHero.astro';
 import CoreValues from '../../components/CoreValues.astro';
 import AppsSection from '../../components/AppsSection.astro';
 import {getLangFromUrl, getStaticPathsFromUi, useTranslations} from '../../i18n/utils';
-import websiteHeaderImg from '../../assets/website_header.jpg';
 import {ui, defaultLang} from '../../i18n/ui';
 import {homepageApps} from '../../config/apps';
 
@@ -47,7 +46,7 @@ const myApps = homepageApps.map(slug => {
 });
 ---
 <BaseLayout description={t('pageDesc')}>
-  <HeroBanner imgSrc={websiteHeaderImg} imgAlt="neuro / dev - neurodivergent software developer"/>
+  <BrandHero/>
 
   <PageDocument title={t('missionTitle')}>
     <p>{t('missionText1')}</p>

@@ -1,0 +1,28 @@
+---
+import logo from '../assets/logo_transparent.svg';
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+<div class="brand-hero">
+  <img src={logo.src} width="180" height="180" alt="neuro / dev" class="brand-hero-logo" />
+  <p class="brand-hero-tagline">{t('brandTagline')}</p>
+</div>
+
+<style>
+  .brand-hero {
+    text-align: center;
+    margin: 16px 0 48px 0;
+  }
+  .brand-hero-logo {
+    width: 180px;
+    height: auto;
+  }
+  .brand-hero-tagline {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--text-muted);
+    margin: 4px 0 0 0;
+  }
+</style>
