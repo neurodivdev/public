@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="56" viewBox="0 0 220 56" fill="currentColor">
+  <rect width="220" height="56" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect width="5" height="56" fill="currentColor"/>
+  <text x="18" y="21" font-family="Georgia, serif" font-size="11" fill="currentColor" font-weight="normal" letter-spacing="0.5">Only</text>
+  <text x="18" y="40" font-family="Georgia, serif" font-size="20" fill="currentColor" font-weight="bold">EU</text>
+  <text x="62" y="22" font-family="Georgia, serif" font-size="8" fill="currentColor" letter-spacing="2" font-weight="normal">LISTED ON</text>
+  <text x="62" y="40" font-family="Georgia, serif" font-size="14" fill="currentColor" font-weight="bold">only-eu.eu</text>
+</svg>
