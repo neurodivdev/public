@@ -11,7 +11,7 @@ const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 ---
 
-<BaseLayout title={t('preregTerms.title')} backUrl={`/${lang}/calm-color-reveal/`} noindex>
+<BaseLayout title={t('preregTerms.title')} noindex>
   <PageDocument title={t('preregTerms.title')}>
     <p class="text-muted">{t('preregTerms.lastUpdated')}</p>
 

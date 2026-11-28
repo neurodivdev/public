@@ -17,14 +17,12 @@ export function getStaticPaths() {
   return getStaticPathsFromUi();
 }
 
-const backUrl = `/${lang}/`;
 const headerImg = lang === 'de' ? germanHeaderImg : defaultHeaderImg;
 ---
 
 <BaseLayout
     title={t('plus2048.pageTitle')}
     description={t('plus2048.pageDesc')}
-    backUrl={backUrl}
 >
   <HeroBanner imgSrc={headerImg} imgAlt={t('plus2048.heroImgAlt')} />
 

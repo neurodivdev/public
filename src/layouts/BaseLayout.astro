@@ -10,12 +10,11 @@ import defaultSocialPreview from '../assets/website_social_media_preview.jpg';
 export interface Props {
   title?: string;
   description?: string;
-  backUrl?: string;
   socialImage?: ImageMetadata | string;
   noindex?: boolean;
 }
 
-const { title, description, backUrl, socialImage, noindex } = Astro.props;
+const { title, description, socialImage, noindex } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
@@ -78,7 +77,7 @@ if (socialImage) {
   </script>
 </head>
 <body>
-<Header backUrl={backUrl} />
+<Header />
 <div class="container">
   <slot />
 </div>

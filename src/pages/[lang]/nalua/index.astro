@@ -15,13 +15,11 @@ export function getStaticPaths() {
   return getStaticPathsFromUi();
 }
 
-const backUrl = `/${lang}/`;
 ---
 
 <BaseLayout
     title={t('nalua.pageTitle')}
     description={t('nalua.pageDesc')}
-    backUrl={backUrl}
 >
   <HeroBanner imgSrc={headerImg} imgAlt={t('nalua.heroImgAlt')} />
 

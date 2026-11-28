@@ -13,7 +13,6 @@ export function getStaticPaths() {
   return getStaticPathsFromUi();
 }
 
-const backUrl = `/${lang}/2048/`;
 const challengeText = {
   fromNamed: t('plus2048.challenge_fromNamed'),
   copyBtn: t('plus2048.challenge_copyBtn'),
@@ -24,7 +23,6 @@ const challengeText = {
 <BaseLayout
     title={t('plus2048.challenge_pageTitle')}
     description={t('plus2048.challenge_pageDesc')}
-    backUrl={backUrl}
     noindex
 >
   <PageDocument title={t('plus2048.challenge_title')}>
