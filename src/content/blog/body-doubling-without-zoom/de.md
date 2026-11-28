@@ -1,7 +1,7 @@
 ---
 title: "Body Doubling ohne Kamera, Calls und sozialen Druck"
 description: "Warum Body Doubling bei exekutiver Dysfunktion hilft, weshalb Live-Video-Calls für viele neurodivergente Menschen eher Stress auslösen, und wie ruhige, virtuelle Gesellschaft ohne Kamera funktioniert."
-pubDate: 2026-11-25
+pubDate: 2026-12-04
 cover: ./cover.jpg
 coverAlt: "Ein minimalistischer dunkler Laptop und eine Keramiktasse neben einem Smartphone, das die ruhige Regenhütte mit dem schreibenden Fuchs aus neben zeigt"
 draft: false

@@ -1,7 +1,7 @@
 ---
 title: "Why Traditional Focus Timers Trigger Shame (And What Zero-Guilt Co-Regulation Looks Like Instead)"
 description: "Why ticking Pomodoro countdowns, broken streaks, and dying virtual trees often trigger ADHD paralysis and shame, and how a zero-guilt focus companion works differently."
-pubDate: 2026-11-24
+pubDate: 2026-11-30
 cover: ./cover.jpg
 coverAlt: "Two sleek dark smartphones side by side showing calm pauses in neben: a capybara waiting beside a closed book with a bookmark, and a fox sipping warmly from a ceramic mug"
 draft: false

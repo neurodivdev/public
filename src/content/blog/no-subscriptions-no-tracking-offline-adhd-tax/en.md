@@ -1,7 +1,7 @@
 ---
 title: 'No Subscriptions, No Tracking, 100% Offline: Why Focus Tools Shouldn''t Be an "ADHD Tax"'
 description: 'Why focus and organization apps built around auto-renewing subscriptions quietly exploit forgetfulness, and why every neuro / dev app is 100% offline, tracker-free, and subscription-free.'
-pubDate: 2026-11-21
+pubDate: 2026-11-19
 cover: ./cover.jpg
 coverAlt: "Three muted pastel icons symbolizing no subscriptions, no tracking, and 100% offline beside an angled dark smartphone showing neben's starry night train with a capybara"
 draft: false

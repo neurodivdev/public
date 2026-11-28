@@ -1,7 +1,7 @@
 ---
 title: "Warum „Zero-Guilt“-Fokus-Tools besser funktionieren als klassische Pomodoro-Timer"
 description: "Warum tickende Countdowns, gerissene Streaks und sterbende virtuelle Bäume oft Scham und Blockaden auslösen, und wie druckfreie Fokus-Begleitung ohne Schuldgefühle funktioniert."
-pubDate: 2026-11-24
+pubDate: 2026-11-30
 cover: ./cover.jpg
 coverAlt: "Zwei dunkle Smartphones nebeneinander mit ruhigen Pausen in neben: ein Capybara neben einem geschlossenen Buch mit Lesezeichen und ein Fuchs, der ruhig aus einer Tasse trinkt"
 draft: false

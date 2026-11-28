@@ -1,7 +1,7 @@
 ---
 title: "Wie ruhige, atmosphärische Räume beim Anfangen helfen"
 description: "Oft scheitert das Anfangen nicht an mangelnder Disziplin, sondern an einer reizüberfluteten Umgebung. Wie reizarme visuelle und akustische Anker die innere Hürde zum Starten senken."
-pubDate: 2026-11-23
+pubDate: 2026-11-27
 cover: ./cover.jpg
 coverAlt: "Zwei dunkle Smartphones nebeneinander mit der verregneten Hütte samt Fuchs und dem ruhigen Nachtzug-Abteil samt Capybara aus neben"
 draft: false

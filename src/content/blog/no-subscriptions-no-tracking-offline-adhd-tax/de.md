@@ -1,7 +1,7 @@
 ---
 title: "Keine Abos, kein Tracking, 100 % offline: Gegen die „ADHS Steuer“ in App Stores"
 description: "Warum ausgerechnet Fokus- und Organisations-Apps mit automatisch verlängernden Abos oft vom Vergessen profitieren, und weshalb alle neuro / dev Apps offline, trackerfrei und ohne Abo funktionieren."
-pubDate: 2026-11-21
+pubDate: 2026-11-19
 cover: ./cover.jpg
 coverAlt: "Drei gedämpfte Pastell-Symbole für keine Abos, kein Tracking und 100 % offline neben einem angewinkelten dunklen Smartphone mit dem Nachtzug und Capybara aus neben"
 draft: false

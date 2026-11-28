@@ -11,11 +11,20 @@ export function parseBlogEntryId(id: string): { slug: string; lang: string } {
   return { slug: id.slice(0, separatorIndex), lang: id.slice(separatorIndex + 1) };
 }
 
-export function selectVisiblePosts<T extends BlogPostLike>(posts: T[], lang: string, includeDrafts: boolean): T[] {
+export interface VisibilityOptions {
+  includeUnpublished: boolean;
+  now: Date;
+}
+
+export function selectVisiblePosts<T extends BlogPostLike>(posts: T[], lang: string, options: VisibilityOptions): T[] {
   return posts
     .filter((post) => parseBlogEntryId(post.id).lang === lang)
-    .filter((post) => includeDrafts || !post.data.draft)
+    .filter((post) => options.includeUnpublished || isPublished(post, options.now))
     .sort((first, second) => second.data.pubDate.getTime() - first.data.pubDate.getTime());
+}
+
+function isPublished(post: BlogPostLike, now: Date): boolean {
+  return !post.data.draft && post.data.pubDate.getTime() <= now.getTime();
 }
 
 export function findMissingTranslations(posts: BlogPostLike[], langs: string[]): string[] {

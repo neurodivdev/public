@@ -1,7 +1,7 @@
 ---
 title: "Body Doubling Without Zoom: How Asynchronous Presence Helps You Start Tasks"
 description: "Why body doubling works for executive dysfunction, why live video calls often backfire for autistic and introverted people, and how quiet virtual presence lowers the barrier to starting."
-pubDate: 2026-11-25
+pubDate: 2026-12-04
 cover: ./cover.jpg
 coverAlt: "A minimalist dark laptop and ceramic mug beside a smartphone displaying the calm rainy cabin scene with a writing fox in neben"
 draft: false

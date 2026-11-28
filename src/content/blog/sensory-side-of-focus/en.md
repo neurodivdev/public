@@ -1,7 +1,7 @@
 ---
 title: "The Sensory Side of Focus: How Cozy Environments Lower the Friction to Start"
 description: "Task initiation rarely fails because of laziness. Often your sensory environment is simply too loud. How calm, predictable visual and acoustic anchors help lower the friction to begin."
-pubDate: 2026-11-23
+pubDate: 2026-11-27
 cover: ./cover.jpg
 coverAlt: "Two sleek dark smartphones side by side displaying the rainy cabin with a fox and the starry night train compartment with a capybara in neben"
 draft: false
