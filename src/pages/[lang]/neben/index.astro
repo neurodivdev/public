@@ -5,7 +5,6 @@ import FeatureSection from '../../../components/FeatureSection.astro';
 import HeroBanner from '../../../components/HeroBanner.astro';
 import CtaSection from '../../../components/CtaSection.astro';
 import FaqSection from '../../../components/FaqSection.astro';
-import IosBetaNote from '../../../components/IosBetaNote.astro';
 import {getLangFromUrl, getStaticPathsFromUi, useTranslations} from '../../../i18n/utils';
 
 export function getStaticPaths() {
@@ -20,10 +19,6 @@ const headerImg = images[`../../../assets/neben/header-${lang}.webp`]?.default
     ?? images['../../../assets/neben/header-en.webp'].default;
 
 const playStoreLink = `https://play.google.com/store/apps/details?id=dev.neurodiv.neben&hl=${lang}`;
-// Nach dem App-Store-Release TestFlight entfernen, stattdessen appStoreLink an CtaSection geben
-// (https://apps.apple.com/app/neben-cozy-body-doubling/id6834490734) und in ui.ts
-// neben.ctaDesc, neben.faq_7_a und neben.iosBeta anpassen.
-const testFlightUrl = 'https://testflight.apple.com/join/A7yhqQpk';
 ---
 
 <BaseLayout
@@ -88,9 +83,8 @@ const testFlightUrl = 'https://testflight.apple.com/join/A7yhqQpk';
       title={t('neben.ctaTitle')}
       description={t('neben.ctaDesc')}
       playStoreLink={playStoreLink}
-  >
-    {testFlightUrl && <IosBetaNote text={t('neben.iosBeta')} testFlightUrl={testFlightUrl} />}
-  </CtaSection>
+      appStoreLink={t('neben.appStoreLink')}
+  />
 
   <FaqSection title={t('neben.faq_title')} prefix="neben.faq_" />
 </BaseLayout>
