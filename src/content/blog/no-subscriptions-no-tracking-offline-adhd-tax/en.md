@@ -1,6 +1,6 @@
 ---
 title: 'No Subscriptions, No Tracking, 100% Offline: Why Focus Tools Shouldn''t Be an "ADHD Tax"'
-description: 'Why focus and organization apps built around auto-renewing subscriptions quietly exploit forgetfulness, and why every neuro / dev app is 100% offline, tracker-free, and subscription-free.'
+description: 'Why focus and organization apps built around auto-renewing subscriptions quietly exploit forgetfulness, and why every neuro / dev app is 100% offline, tracker-free, and subscription-free.'
 pubDate: 2026-11-19
 cover: ./cover.jpg
 coverAlt: "Three muted pastel icons symbolizing no subscriptions, no tracking, and 100% offline beside an angled dark smartphone showing neben's starry night train with a capybara"
@@ -42,7 +42,7 @@ That is deeply personal rhythm data. You should never have to hand it over to ad
 
 ## My alternative: 100% offline, zero tracking, zero subscriptions
 
-When I started building **neuro / dev** as a neurodivergent solo developer, I made one simple commitment that applies to every app I ship.
+When I started building **neuro&nbsp;/&#8198;dev** as a neurodivergent solo developer, I made one simple commitment that applies to every app I ship.
 
 Every app is 100% offline. It works on trains, on planes and on offline days, without accounts, logins or cloud lock-in.
 
@@ -50,7 +50,7 @@ None of them contains tracking or ads, so there are no analytics SDKs, ad networ
 
 And there are no subscriptions, ever. An app is either completely free forever, supported by honest, voluntary *Pay-What-You-Want* appreciation, or it follows a transparent **Free-to-Try + One-Time Purchase** model.
 
-You can see the same standard across the whole **neuro / dev** library. [nalua](/en/nalua) (haptic breathing) and [yurua](/en/yurua) (zero-pressure decision maker) are **100% free forever**, with zero paywalls. Anyone who wants to support development can leave a voluntary one-time tip.
+You can see the same standard across the whole **neuro&nbsp;/&#8198;dev** library. [nalua](/en/nalua) (haptic breathing) and [yurua](/en/yurua) (zero-pressure decision maker) are **100% free forever**, with zero paywalls. Anyone who wants to support development can leave a voluntary one-time tip.
 
 [koushi](/en/koushi) (word-fit puzzles), [abayo 2048](/en/2048) (handcrafted 2048 brainteaser) and [Calm Color Reveal](/en/calm-color-reveal) (low-stimulation coloring for kids and adults) each give you generous permanent free content. Their trials never auto-convert, and a single, transparent one-time unlock gets you the full collection if you want it.
 

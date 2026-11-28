@@ -2,7 +2,7 @@ export const defaultLang = 'en';
 
 export const ui = {
   en: {
-    'pageTitle': "neuro / dev | Digital Retreats & Peaceful Apps",
+    'pageTitle': "neuro\u00a0/\u2006dev | Digital Retreats & Peaceful Apps",
     'pageDesc': "Digital retreats with zero sensory overload. I build peaceful apps free from ads and dopamine traps, designed for neurodivergent people and anyone seeking calm.",
     'themeBtnText': "Mode",
     'langBtnText': "DE",
@@ -30,7 +30,7 @@ export const ui = {
     'app_2048_title': 'abayo 2048',
     'app_2048_desc': 'The classic swipe-and-merge puzzle, rebuilt as handcrafted levels with walls, holes and portals. No ads, no timer, no pressure – just calm strategy.',
     'footerCopyright': "All rights reserved.",
-    'footerAbout': "About neuro / dev",
+    'footerAbout': "About neuro\u00a0/\u2006dev",
     'footerImprint': "Legal Notice",
     'footerPrivacy': "Privacy Policy",
     'badge.playStoreAlt': "Get it on Google Play",
@@ -44,7 +44,7 @@ export const ui = {
 
     // Blog
     'blog.url': "blog",
-    'blog.pageTitle': "Blog - neuro / dev",
+    'blog.pageTitle': "Blog - neuro\u00a0/\u2006dev",
     'blog.pageDesc': "Notes on neuro-inclusive app design, calm technology and building digital retreats as a neurodivergent solo developer.",
     'blog.title': "Blog",
     'blog.subtitle': "Notes on calm technology and neuro-inclusive design.",
@@ -404,7 +404,7 @@ export const ui = {
     '404.btn': "Go to Homepage",
   },
   de: {
-    'pageTitle': "neuro / dev | Digitale Rückzugsorte. Null Reizüberflutung.",
+    'pageTitle': "neuro\u00a0/\u2006dev | Digitale Rückzugsorte. Null Reizüberflutung.",
     'pageDesc': "Digitale Rückzugsorte. Null Reizüberflutung. Ich entwickle ruhige Apps ohne Werbung und Dopamin-Fallen – für neurodivergente Menschen und alle, die Ruhe suchen.",
     'themeBtnText': "Modus",
     'langBtnText': "EN",
@@ -432,7 +432,7 @@ export const ui = {
     'app_2048_title': 'abayo 2048',
     'app_2048_desc': 'Das bekannte Wisch-und-Verschmelz-Spiel als handgebautes Denkspiel mit Wänden, Löchern und Portalen. Keine Werbung, kein Timer, kein Druck – nur ruhige Strategie.',
     'footerCopyright': "Alle Rechte vorbehalten.",
-    'footerAbout': "Über neuro / dev",
+    'footerAbout': "Über neuro\u00a0/\u2006dev",
     'footerImprint': "Impressum",
     'footerPrivacy': "Datenschutz",
     'badge.playStoreAlt': "Jetzt bei Google Play",
@@ -446,7 +446,7 @@ export const ui = {
 
     // Blog
     'blog.url': "blog",
-    'blog.pageTitle': "Blog - neuro / dev",
+    'blog.pageTitle': "Blog - neuro\u00a0/\u2006dev",
     'blog.pageDesc': "Notizen zu neuro-inklusivem App-Design, ruhiger Technik und dem Bau digitaler Rückzugsorte als neurodivergenter Solo-Entwickler.",
     'blog.title': "Blog",
     'blog.subtitle': "Notizen zu ruhiger Technik und neuro-inklusivem Design.",

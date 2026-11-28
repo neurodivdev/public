@@ -146,7 +146,7 @@ export function buildTerms(app: TermsApp, lang: Lang, links: { imprint: string; 
     s.push({
       title: '1. Geltungsbereich und Anbieter',
       html: [
-        `Diese Nutzungsbedingungen gelten für die Nutzung der App <strong>${n}</strong> („die App“) auf Android und iOS. Anbieter der App ist Dennis Hartrampf, neuro / dev, Priorter Dorfstr. 33, 14641 Wustermark, Deutschland („ich“). Weitere Angaben finden Sie im <a href="${links.imprint}">Impressum</a>.`,
+        `Diese Nutzungsbedingungen gelten für die Nutzung der App <strong>${n}</strong> („die App“) auf Android und iOS. Anbieter der App ist Dennis Hartrampf, neuro\u00a0/\u2006dev, Priorter Dorfstr. 33, 14641 Wustermark, Deutschland („ich“). Weitere Angaben finden Sie im <a href="${links.imprint}">Impressum</a>.`,
         `Zusätzlich gelten die Bedingungen des App-Stores, über den Sie die App beziehen (Google Play bzw. Apple App Store). Bei Widersprüchen zu zwingenden Vorgaben des jeweiligen Stores gehen diese vor.`,
       ],
     });
@@ -292,7 +292,7 @@ export function buildTerms(app: TermsApp, lang: Lang, links: { imprint: string; 
   s.push({
     title: '1. Scope and Provider',
     html: [
-      `These Terms of Service apply to your use of the app <strong>${n}</strong> ("the App") on Android and iOS. The App is provided by Dennis Hartrampf, neuro / dev, Priorter Dorfstr. 33, 14641 Wustermark, Germany ("I", "me"). Further details are available in the <a href="${links.imprint}">legal notice</a>.`,
+      `These Terms of Service apply to your use of the app <strong>${n}</strong> ("the App") on Android and iOS. The App is provided by Dennis Hartrampf, neuro\u00a0/\u2006dev, Priorter Dorfstr. 33, 14641 Wustermark, Germany ("I", "me"). Further details are available in the <a href="${links.imprint}">legal notice</a>.`,
       `In addition, the terms of the app store through which you obtain the App (Google Play or the Apple App Store) apply. Where these terms conflict with mandatory requirements of the respective store, the store's requirements take precedence.`,
     ],
   });

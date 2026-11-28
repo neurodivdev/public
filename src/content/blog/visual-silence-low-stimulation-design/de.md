@@ -3,7 +3,7 @@ title: "Visual Silence: Warum viele „beruhigende“ Apps eigentlich überforde
 description: "Viele Wellness-, Habit- und Fokus-Apps versprechen Ruhe, überfluten dich aber gleichzeitig mit grellen Farben, Pop-ups, Streaks und Badges. Was hinter der Design-Philosophie der Visual Silence steckt."
 pubDate: 2026-11-22
 cover: ./cover.jpg
-coverAlt: "Drei dunkle OLED-Smartphones nebeneinander als Beispiel für Visual Silence bei neuro / dev: der weiche Lavendel-Schein von nalua, die Regenhütte mit Fuchs aus neben und das ruhige Raster von abayo 2048"
+coverAlt: "Drei dunkle OLED-Smartphones nebeneinander als Beispiel für Visual Silence bei neuro / dev: der weiche Lavendel-Schein von nalua, die Regenhütte mit Fuchs aus neben und das ruhige Raster von abayo 2048"
 draft: false
 ---
 
@@ -13,7 +13,7 @@ Zuerst will ein fünfteiliges Onboarding-Quiz dein Stresslevel wissen und drei p
 
 Im App Store steht sechsmal das Wort *Ruhe*. In der App selbst fühlt sich dein Kopf an, als stündest du am Samstagnachmittag in einem neonbeleuchteten Supermarkt.
 
-Genau dieser Widerspruch zwischen dem, was viele Apps *versprechen*, und dem, wie sie sich *anfühlen*, ist der Grund, warum jede App bei **neuro / dev** einer klaren Design-Philosophie folgt: **Visual Silence**.
+Genau dieser Widerspruch zwischen dem, was viele Apps *versprechen*, und dem, wie sie sich *anfühlen*, ist der Grund, warum jede App bei **neuro&nbsp;/&#8198;dev** einer klaren Design-Philosophie folgt: **Visual Silence**.
 
 ## Warum selbst „hübsche“ Interfaces das Nervensystem erschöpfen
 
@@ -47,7 +47,7 @@ Auch der Start soll ohne Reibung gelingen. Es gibt keine endlosen Menüs, keinen
 
 > Gutes reizarmes Design erkennst du an einem simplen körperlichen Signal: Wenn du die App öffnest, sinken deine Schultern, statt sich anzuspannen.
 
-## Wie Visual Silence in jeder neuro / dev App aussieht
+## Wie Visual Silence in jeder neuro&nbsp;/&#8198;dev App aussieht
 
 Weil Visual Silence kein Marketing-Spruch ist, sondern eine handfeste Bauvorschrift, zeigt sie sich in jeder meiner Apps genau dort, wo sie am meisten zählt.
 

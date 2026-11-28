@@ -6,7 +6,7 @@ const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 ---
 <div class="brand-hero">
-  <img src={logo.src} width="180" height="180" alt="neuro / dev" class="brand-hero-logo" />
+  <img src={logo.src} width="180" height="180" alt={"neuro\u00a0/\u2006dev"} class="brand-hero-logo" />
   <p class="brand-hero-tagline">{t('brandTagline')}</p>
 </div>
 

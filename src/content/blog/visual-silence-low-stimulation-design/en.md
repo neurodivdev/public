@@ -3,7 +3,7 @@ title: 'Visual Silence: Why Most "Calming" Apps Still Overstimulate Your Brain'
 description: 'Many wellness, habit, and focus apps promise calm while bombarding you with bright gradients, pop-ups, streaks, and badges. What Visual Silence actually looks like in UI design.'
 pubDate: 2026-11-22
 cover: ./cover.jpg
-coverAlt: "Three dark OLED smartphones side by side showing Visual Silence across neuro / dev apps: nalua's soft lavender breathing glow, neben's rainy cabin with a fox, and abayo 2048's muted teal puzzle grid"
+coverAlt: "Three dark OLED smartphones side by side showing Visual Silence across neuro / dev apps: nalua's soft lavender breathing glow, neben's rainy cabin with a fox, and abayo 2048's muted teal puzzle grid"
 draft: false
 ---
 
@@ -13,7 +13,7 @@ First, a five-screen onboarding quiz asks you to rate your stress level and pick
 
 On the app store page, the word *calm* appears six times. Inside the app, your brain feels like it just walked into a brightly lit supermarket at rush hour.
 
-This gap between what wellness apps *promise* and how they actually *feel* is the reason every app at **neuro / dev** is built around one guiding design principle: **Visual Silence**.
+This gap between what wellness apps *promise* and how they actually *feel* is the reason every app at **neuro&nbsp;/&#8198;dev** is built around one guiding design principle: **Visual Silence**.
 
 ## Why "pretty" interfaces still exhaust your nervous system
 
@@ -47,7 +47,7 @@ Getting started should take no effort either. There are no sprawling menus, no m
 
 > Good low-stimulation design is easy to recognize: when you open the app, your shoulders drop instead of tensing up.
 
-## How Visual Silence shapes every neuro / dev app
+## How Visual Silence shapes every neuro&nbsp;/&#8198;dev app
 
 Because Visual Silence is a real engineering constraint rather than a marketing buzzword, it looks slightly different in each app, depending on what your brain needs in that moment.
 

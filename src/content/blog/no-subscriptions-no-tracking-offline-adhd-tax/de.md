@@ -1,6 +1,6 @@
 ---
 title: "Keine Abos, kein Tracking, 100 % offline: Gegen die „ADHS Steuer“ in App Stores"
-description: "Warum ausgerechnet Fokus- und Organisations-Apps mit automatisch verlängernden Abos oft vom Vergessen profitieren, und weshalb alle neuro / dev Apps offline, trackerfrei und ohne Abo funktionieren."
+description: "Warum ausgerechnet Fokus- und Organisations-Apps mit automatisch verlängernden Abos oft vom Vergessen profitieren, und weshalb alle neuro / dev Apps offline, trackerfrei und ohne Abo funktionieren."
 pubDate: 2026-11-19
 cover: ./cover.jpg
 coverAlt: "Drei gedämpfte Pastell-Symbole für keine Abos, kein Tracking und 100 % offline neben einem angewinkelten dunklen Smartphone mit dem Nachtzug und Capybara aus neben"
@@ -42,7 +42,7 @@ Das sind zutiefst persönliche Lebens- und Belastungsdaten. Niemand sollte sie a
 
 ## Mein Gegenentwurf: 100 % offline, kein Tracking, keine Abos
 
-Als ich **neuro / dev** als neurodivergenter Solo-Entwickler gestartet habe, stand eine Regel von Anfang an fest, und sie gilt ausnahmslos für jede App.
+Als ich **neuro&nbsp;/&#8198;dev** als neurodivergenter Solo-Entwickler gestartet habe, stand eine Regel von Anfang an fest, und sie gilt ausnahmslos für jede App.
 
 Alle Apps funktionieren komplett offline, im Zug, im Flugzeug und an Offline-Tagen, ohne Konto, ohne Login und ohne Cloud-Abhängigkeit.
 
@@ -50,7 +50,7 @@ Tracking und Werbung gibt es in keiner von ihnen, also weder Analyse-Tracker noc
 
 Und Abos gibt es niemals. Entweder ist eine App für immer komplett kostenlos, getragen von freiwilliger *Pay-what-you-want*-Wertschätzung, oder sie setzt auf ein ehrliches **Free-to-Try + Einmalkauf**-Modell.
 
-Dieses Prinzip zieht sich durch das gesamte Portfolio von **neuro / dev**. [nalua](/de/nalua) (spürbare Atem-App) und [yurua](/de/yurua) (druckfreie Entscheidungshilfe) sind **für immer komplett kostenlos**, ohne jede Paywall. Wer die Entwicklung unterstützen möchte, kann freiwillig einmalig etwas dazugeben.
+Dieses Prinzip zieht sich durch das gesamte Portfolio von **neuro&nbsp;/&#8198;dev**. [nalua](/de/nalua) (spürbare Atem-App) und [yurua](/de/yurua) (druckfreie Entscheidungshilfe) sind **für immer komplett kostenlos**, ohne jede Paywall. Wer die Entwicklung unterstützen möchte, kann freiwillig einmalig etwas dazugeben.
 
 [koushi](/de/koushi) (Gitterrätsel), [abayo 2048](/de/2048) (handgebautes 2048-Denkspiel) und [Calm Color Reveal](/de/calm-color-reveal) (reizarmes Ausmal-Abenteuer für Kinder und Erwachsene) bieten jeweils einen großzügigen, dauerhaft kostenlosen Bereich. Eine sich verlängernde Testphase gibt es dort nicht, für die Vollversion genau einen transparenten Einmalkauf.
 
