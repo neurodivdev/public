@@ -61,7 +61,7 @@ You still get the visual cue of someone quietly focused beside you. You still ge
 
 This exact frustration is why I built [neben](/en/neben) (*neben* is the German word for *beside*).
 
-The idea is deliberately simple: you place your phone beside your laptop, your notebook, or whatever is in front of you. On the screen, a calm illustrated animal companion, such as a fox in a rainy attic cabin or a capybara in a quiet night train, sits at a warm, lamplit desk and quietly reads, writes, and turns pages alongside you.
+The idea is deliberately simple: you place your phone beside your laptop, your notebook, or whatever is in front of you. On the screen, a calm illustrated animal companion, such as a fox in a rainy attic cabin, a capybara in a quiet night train or a raccoon in a harbor office at blue hour, sits at a warm, lamplit desk and quietly reads, writes, and turns pages alongside you.
 
 There is no camera, no microphone, no account, and no stranger waiting on the other end. Everything runs 100% offline on your device.
 

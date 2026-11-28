@@ -61,7 +61,7 @@ Der visuelle Anker bleibt erhalten: Da sitzt jemand, der in aller Ruhe arbeitet.
 
 Aus genau dieser Erfahrung heraus habe ich [neben](/de/neben) entwickelt.
 
-Das Prinzip ist bewusst schlicht: Du stellst dein Handy neben deinen Laptop, dein Buch oder das, was gerade vor dir liegt. Auf dem Bildschirm sitzt ein ruhiger, illustrierter Tier-Begleiter, etwa ein Fuchs in einer verregneten Hütte oder ein Capybara in einem Nachtzug, im warmen Lampenlicht an seinem Schreibtisch und liest, schreibt und blättert still neben dir mit.
+Das Prinzip ist bewusst schlicht: Du stellst dein Handy neben deinen Laptop, dein Buch oder das, was gerade vor dir liegt. Auf dem Bildschirm sitzt ein ruhiger, illustrierter Tier-Begleiter, etwa ein Fuchs in einer verregneten Hütte, ein Capybara in einem Nachtzug oder ein Waschbär in einem Hafenbüro zur blauen Stunde, im warmen Lampenlicht an seinem Schreibtisch und liest, schreibt und blättert still neben dir mit.
 
 Es gibt keine Kamera, kein Mikrofon, kein Konto und keine fremden Menschen. **neben** läuft zu 100 % privat und offline auf deinem Gerät.
 

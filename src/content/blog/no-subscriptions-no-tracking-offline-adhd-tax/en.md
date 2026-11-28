@@ -64,7 +64,7 @@ You do not need an account to open it. It collects zero analytics and runs 100% 
 And you never have to worry about a trial sneaking into your monthly budget:
 
 * **Free forever:** The rainy cabin, the fox, rain and brown noise, sessions up to 30 minutes, and your first cozy unlocks are yours to keep without a time limit.
-* **One fair one-time unlock:** If you love working beside **neben** and want the full experience (the night train, the capybara, longer and open-ended sessions, all room unlocks, and every future retreat and companion still to come), you unlock it once and keep it permanently.
+* **One fair one-time unlock:** If you love working beside **neben** and want the full experience (every other retreat and companion, from the night train to the Captain's Study and from the capybara to the raccoon, longer and open-ended sessions, all room unlocks, and every future retreat and companion still to come), you unlock it once and keep it permanently.
 
 No recurring charge ticking in the back of your mind. No guilt if you step away for three weeks and come back when you need quiet company again.
 

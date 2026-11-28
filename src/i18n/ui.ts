@@ -231,7 +231,7 @@ export const ui = {
     'neben.pageDesc': "Body doubling for ADHD, autistic and PDA people, and for everyone else. A calm animal companion works quietly beside you. No camera, no streaks, no subscription. 100% private and offline.",
     'neben.heroImgAlt': "neben app - a fox with round glasses writes at a cozy desk by lamplight in a rainy cabin, next to the words Body Doubling, zero pressure",
     'neben.title': "neben",
-    'neben.intro': "<strong>Body doubling without guilt.</strong> Place your phone beside your laptop, your book or wherever you need to do your work: a calm animal companion sits at a cozy desk, in a rainy cabin or a night train, and reads and writes right alongside you. No camera, no strangers, no social pressure. And if you need to step away, nothing dies and no one gets sad. Your companion simply waits for you. <em>neben</em> is German for <em>beside</em>. It works for anyone who wants a calm focus companion, and it was designed around the needs of neurodivergent people.",
+    'neben.intro': "<strong>Body doubling without guilt.</strong> Place your phone beside your laptop, your book or wherever you need to do your work: a calm animal companion sits at a cozy desk, in a rainy cabin, a night train, a harbor office, a mountain weather station or the Captain's Study among the stars, and reads and writes right alongside you. No camera, no strangers, no social pressure. And if you need to step away, nothing dies and no one gets sad. Your companion simply waits for you. <em>neben</em> is German for <em>beside</em>. It works for anyone who wants a calm focus companion, and it was designed around the needs of neurodivergent people.",
 
     'neben.h2_nd': "Made for Neurodivergent People",
     'neben.p_nd': "neben is for everyone, but every detail was shaped by what neurodivergent people often struggle with in classic focus apps:",
@@ -239,7 +239,7 @@ export const ui = {
     'neben.li_nd_2': "<strong>Autism:</strong> Low stimulation, slow animations, no surprises. Nothing in the room changes unasked, sounds are fully under your control, and the scene stays the same every time you open it.",
     'neben.li_nd_3': "<strong>PDA (Pathological Demand Avoidance):</strong> No demands. No streaks to keep, no goals to hit, no reminders to come back. Your companion models breaks instead of asking you to take them. You can follow along or ignore them.",
     'neben.li_nd_4': "<strong>RSD (Rejection Sensitive Dysphoria):</strong> Nothing in neben punishes or disappoints you. No dying tree, no sad bean and no lost knitting, no broken streak. If you stop early, your focus minutes still count.",
-    'neben.li_nd_5': "<strong>Misophonia:</strong> Your companion drinks and eats in silence. No slurping, no chewing, no smacking. The sounds you hear are rain, rails, brown noise and, if you like, a purring cat.",
+    'neben.li_nd_5': "<strong>Misophonia:</strong> Your companion drinks and eats in silence. No slurping, no chewing, no smacking. The sounds you hear are rain, rails, waves, wind, a quiet engine hum, brown noise and, if you like, a purring cat.",
 
     'neben.h2_1': "Focus Without Guilt",
     'neben.p_1': "Classic focus timers punish you when real life gets in the way. A tree dies, a pet gets sad. neben does the opposite:",
@@ -259,13 +259,13 @@ export const ui = {
 
     'neben.h2_4': "Visual Calm & Quiet Sounds",
     'neben.li_4_1': "<strong>Dark OLED Look:</strong> warm lamplight and slow animations, with pixel shift and respect for the system's reduce-motion setting.",
-    'neben.li_4_2': "<strong>Sounds to Mix:</strong> gentle rain, brown noise, the soft rattle of the night train. Every sound has its own slider and blends with your music or podcasts.",
-    'neben.li_4_3': "<strong>Pick Your Retreat and Your Companion:</strong> a rainy cabin or a night train with the landscape drifting past the window, and a fox or a capybara at the desk. Every companion works in every retreat and wears its accessories everywhere. More retreats and companions are on the way.",
+    'neben.li_4_2': "<strong>Sounds to Mix:</strong> gentle rain, the soft rattle of the night train, waves in the harbor, mountain wind, the quiet hum of the ship's engine and brown noise. Every sound has its own slider and blends with your music or podcasts.",
+    'neben.li_4_3': "<strong>Pick Your Retreat and Your Companion:</strong> a rainy cabin, a night train with the landscape drifting past the window, a harbor office at blue hour, a mountain weather station among snowy peaks or the Captain's Study on a peaceful research ship in deep space. At the desk: a fox, a capybara, a toad or a raccoon. Every companion works in every retreat and wears its accessories everywhere. More retreats and companions are on the way.",
 
     'neben.h2_5': "Fair & Private",
     'neben.li_5_1': "<strong>100% Private:</strong> no account, no tracking, no analytics, no ads. neben works completely offline.",
     'neben.li_5_2': "<strong>Free Forever:</strong> the rainy cabin, the fox, rain and brown noise, sessions up to 30 minutes and your first unlocks.",
-    'neben.li_5_3': "<strong>One Fair Unlock, No Subscription:</strong> a single one-time purchase unlocks the night train, the capybara, longer and open-ended sessions and everything that grows into your retreat. All retreats and companions still to come are included too.",
+    'neben.li_5_3': "<strong>One Fair Unlock, No Subscription:</strong> a single one-time purchase unlocks every other retreat and companion, from the night train to the Captain's Study and from the capybara to the raccoon, plus longer and open-ended sessions and everything that grows into your retreat. All retreats and companions still to come are included too.",
 
     'neben.ctaTitle': "Ready to focus beside a calm companion?",
     'neben.appStoreLink': "https://apps.apple.com/us/app/neben-body-doubling-focus/id6834490734",
@@ -657,7 +657,7 @@ export const ui = {
     'neben.pageDesc': "Body Doubling für Menschen mit ADHS, Autismus und PDA und für alle anderen. Ein ruhiger Tier-Begleiter arbeitet still neben dir. Keine Kamera, keine Streaks, kein Abo. 100 % privat und offline.",
     'neben.heroImgAlt': "neben App - Ein Fuchs mit runder Brille schreibt im Lampenlicht an einem gemütlichen Schreibtisch in einer verregneten Hütte, daneben der Schriftzug Body Doubling ohne Druck",
     'neben.title': "neben",
-    'neben.intro': "<strong>Body Doubling ohne Schuldgefühle.</strong> Stell dein Handy neben deinen Laptop, dein Buch oder wo auch immer du arbeitest: Ein ruhiger Tier-Begleiter sitzt an einem gemütlichen Schreibtisch, in einer verregneten Hütte oder einem Nachtzug, und liest und schreibt direkt neben dir. Keine Kamera, keine Fremden, kein sozialer Druck. Und wenn du kurz weg musst, stirbt nichts und niemand wird traurig. Dein Begleiter wartet einfach auf dich. neben ist für alle gemacht, die einen ruhigen Fokus-Begleiter suchen, und rund um die Bedürfnisse neurodivergenter Menschen gestaltet.",
+    'neben.intro': "<strong>Body Doubling ohne Schuldgefühle.</strong> Stell dein Handy neben deinen Laptop, dein Buch oder wo auch immer du arbeitest: Ein ruhiger Tier-Begleiter sitzt an einem gemütlichen Schreibtisch, in einer verregneten Hütte, einem Nachtzug, einem Hafenbüro, einer Bergwetterstation oder der Captain's Study zwischen den Sternen, und liest und schreibt direkt neben dir. Keine Kamera, keine Fremden, kein sozialer Druck. Und wenn du kurz weg musst, stirbt nichts und niemand wird traurig. Dein Begleiter wartet einfach auf dich. neben ist für alle gemacht, die einen ruhigen Fokus-Begleiter suchen, und rund um die Bedürfnisse neurodivergenter Menschen gestaltet.",
 
     'neben.h2_nd': "Für neurodivergente Menschen gemacht",
     'neben.p_nd': "neben ist für alle da, aber jedes Detail ist aus dem entstanden, woran neurodivergente Menschen bei klassischen Fokus-Apps oft scheitern:",
@@ -665,7 +665,7 @@ export const ui = {
     'neben.li_nd_2': "<strong>Autismus:</strong> Reizarm, langsame Animationen, keine Überraschungen. Nichts im Raum ändert sich ungefragt, alle Klänge hast du selbst in der Hand, und die Szene ist bei jedem Öffnen dieselbe.",
     'neben.li_nd_3': "<strong>PDA (Pathological Demand Avoidance):</strong> Keine Anforderungen. Keine Streaks, keine Ziele, keine Erinnerungen zurückzukommen. Dein Begleiter macht Pausen vor, statt sie von dir zu verlangen. Du kannst mitmachen oder es lassen.",
     'neben.li_nd_4': "<strong>RSD (Rejection Sensitive Dysphoria):</strong> Nichts in neben bestraft oder enttäuscht dich. Kein sterbender Baum, keine traurige Bohne und kein verlorenes Strickstück, keine gerissene Serie. Auch wenn du früher aufhörst, zählen deine Fokus-Minuten.",
-    'neben.li_nd_5': "<strong>Misophonie:</strong> Dein Begleiter trinkt und isst lautlos. Kein Schlürfen, kein Kauen, kein Schmatzen. Zu hören sind nur Regen, Schienen, braunes Rauschen und, wenn du magst, eine schnurrende Katze.",
+    'neben.li_nd_5': "<strong>Misophonie:</strong> Dein Begleiter trinkt und isst lautlos. Kein Schlürfen, kein Kauen, kein Schmatzen. Zu hören sind nur Regen, Schienen, Wellen, Wind, ein leises Brummen des Antriebs, braunes Rauschen und, wenn du magst, eine schnurrende Katze.",
 
     'neben.h2_1': "Fokus ohne Schuldgefühle",
     'neben.p_1': "Klassische Fokus-Timer bestrafen dich, wenn das echte Leben dazwischenkommt. Ein Baum stirbt, ein Haustier wird traurig. neben macht es anders:",
@@ -685,13 +685,13 @@ export const ui = {
 
     'neben.h2_4': "Visuelle Stille & ruhige Klänge",
     'neben.li_4_1': "<strong>Dunkle OLED-Ästhetik:</strong> warmes Lampenlicht und langsame Animationen, mit Pixel-Shift und Rücksicht auf die Systemeinstellung „Bewegung reduzieren“.",
-    'neben.li_4_2': "<strong>Klänge zum Mischen:</strong> sanfter Regen, braunes Rauschen, das leise Rattern des Nachtzugs. Jeder Klang hat seinen eigenen Regler und mischt sich mit deiner Musik oder deinen Podcasts.",
-    'neben.li_4_3': "<strong>Rückzugsort und Begleiter frei wählbar:</strong> eine verregnete Hütte oder ein Nachtzug, vor dessen Fenster die Landschaft vorbeizieht, und am Schreibtisch ein Fuchs oder ein Capybara. Jeder Begleiter passt in jeden Rückzugsort und trägt seine Accessoires überall. Weitere Rückzugsorte und Begleiter sind in Arbeit.",
+    'neben.li_4_2': "<strong>Klänge zum Mischen:</strong> sanfter Regen, das leise Rattern des Nachtzugs, Wellen im Hafen, Bergwind, das leise Brummen des Schiffsantriebs und braunes Rauschen. Jeder Klang hat seinen eigenen Regler und mischt sich mit deiner Musik oder deinen Podcasts.",
+    'neben.li_4_3': "<strong>Rückzugsort und Begleiter frei wählbar:</strong> eine verregnete Hütte, ein Nachtzug, vor dessen Fenster die Landschaft vorbeizieht, ein Hafenbüro zur blauen Stunde, eine Bergwetterstation zwischen Schneegipfeln oder die Captain's Study auf einem friedlichen Forschungsschiff im All. Am Schreibtisch sitzt ein Fuchs, ein Capybara, eine Kröte oder ein Waschbär. Jeder Begleiter passt in jeden Rückzugsort und trägt seine Accessoires überall. Weitere Rückzugsorte und Begleiter sind in Arbeit.",
 
     'neben.h2_5': "Fair & privat",
     'neben.li_5_1': "<strong>100 % privat:</strong> kein Konto, kein Tracking, keine Analyse, keine Werbung. neben funktioniert komplett offline.",
     'neben.li_5_2': "<strong>Kostenlos für immer:</strong> die Regenhütte, der Fuchs, Regen und braunes Rauschen, Sessions bis 30 Minuten und deine ersten Freischaltungen.",
-    'neben.li_5_3': "<strong>Eine faire Freischaltung, kein Abo:</strong> Ein einziger Einmalkauf schaltet den Nachtzug, das Capybara, längere und offene Sessions und alles frei, was in deinen Rückzugsort wächst. Auch alle Rückzugsorte und Begleiter, die noch kommen, sind enthalten.",
+    'neben.li_5_3': "<strong>Eine faire Freischaltung, kein Abo:</strong> Ein einziger Einmalkauf schaltet alle weiteren Rückzugsorte und Begleiter frei, vom Nachtzug bis zur Captain's Study und vom Capybara bis zum Waschbären, dazu längere und offene Sessions und alles, was in deinen Rückzugsort wächst. Auch alle Rückzugsorte und Begleiter, die noch kommen, sind enthalten.",
 
     'neben.ctaTitle': "Bereit, neben einem ruhigen Begleiter zu fokussieren?",
     'neben.appStoreLink': "https://apps.apple.com/de/app/neben-body-doubling-fokus/id6834490734",

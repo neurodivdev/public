@@ -64,7 +64,7 @@ Du brauchst kein Konto, um loszulegen. Es gibt keinerlei Tracking und keine Anal
 Und du musst dir nie merken, irgendetwas rechtzeitig zu kündigen:
 
 * **Für immer kostenlos:** Die Regenhütte, der Fuchs, Regen und braunes Rauschen, Sessions bis 30 Minuten und deine ersten Freischaltungen bleiben dauerhaft gratis, ohne Ablaufdatum.
-* **Ein einziger, fairer Einmalkauf:** Wenn du gern neben deinem Begleiter arbeitest und alles freischalten möchtest (den Nachtzug, das Capybara, längere und offene Sessions, alle Raum-Details und alle künftigen Rückzugsorte und Begleiter), zahlst du einmal und behältst es dauerhaft.
+* **Ein einziger, fairer Einmalkauf:** Wenn du gern neben deinem Begleiter arbeitest und alles freischalten möchtest (alle weiteren Rückzugsorte und Begleiter, vom Nachtzug bis zur Captain's Study und vom Capybara bis zum Waschbären, längere und offene Sessions, alle Raum-Details und alle künftigen Rückzugsorte und Begleiter), zahlst du einmal und behältst es dauerhaft.
 
 Keine laufenden Kosten im Hinterkopf. Kein schlechtes Gewissen, wenn du die App mal drei Wochen lang nicht brauchst und erst dann wieder öffnest, wenn du ruhige Gesellschaft am Schreibtisch suchst.
 
