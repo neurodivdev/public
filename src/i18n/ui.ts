@@ -233,7 +233,7 @@ export const ui = {
     'neben.p_nd_1': "With ADHD, getting started is often the hardest part. A companion who is already working makes that first step smaller. When hyperfocus makes you forget to eat or drink, it gently reminds you, and because the timer stays hidden, time blindness doesn't turn into time pressure.",
     'neben.p_nd_2': "For autistic people, predictability matters. The animations are slow, nothing in the room changes without you asking, every sound is under your control, and the scene looks the same each time you open it.",
     'neben.p_nd_3': "If you live with PDA (Pathological Demand Avoidance), neben asks nothing of you. There are no streaks, no goals and no reminders to come back. Your companion takes breaks itself instead of telling you to, and you can follow along or ignore it.",
-    'neben.p_nd_4': "If rejection sensitivity (RSD) makes small failures sting, there is nothing here to disappoint you: no dying tree, no sad bean, no lost knitting, no broken streak. Stopping early is fine. Your focus minutes still count.",
+    'neben.p_nd_4': "If RSD (rejection sensitivity dysphoria) makes small failures sting, there is nothing here to disappoint you: no dying tree, no sad bean, no lost knitting, no broken streak. Stopping early is fine. Your focus minutes still count.",
     'neben.p_nd_5': "With misophonia, eating sounds can ruin everything. Your companion eats and drinks in complete silence. What you hear is rain, rails, waves, wind, a quiet engine hum, brown noise and, if you like, a purring cat.",
 
     'neben.h2_1': "Focus Without Guilt",
@@ -633,10 +633,10 @@ export const ui = {
     'neben.h2_nd': "Für neurodivergente Menschen gemacht",
     'neben.p_nd': "neben ist für alle da, aber die meisten Details sind aus dem entstanden, woran neurodivergente Menschen bei klassischen Fokus-Apps oft scheitern.",
     'neben.p_nd_1': "Mit ADHS ist das Anfangen oft das Schwerste. Ein Begleiter, der schon arbeitet, macht diesen ersten Schritt kleiner. Wenn der Hyperfokus Essen und Trinken ausblendet, erinnert er dich sanft daran, und weil die Zeit verborgen bleibt, wird aus Zeitblindheit kein Zeitdruck.",
-    'neben.p_nd_2': "Für autistische Menschen zählt Vorhersehbarkeit. Die Animationen sind langsam, nichts im Raum ändert sich ungefragt, jeden Klang hast du selbst in der Hand, und die Szene sieht bei jedem Öffnen gleich aus.",
+    'neben.p_nd_2': "Für autistische Menschen zählt Vorhersehbarkeit. Die Animationen sind langsam, nichts im Raum ändert sich ungefragt, für jeden Klang kannst du die Lautstärke einstellen, und die Szene sieht bei jedem Öffnen gleich aus.",
     'neben.p_nd_3': "Wenn du mit PDA (Pathological Demand Avoidance) lebst, verlangt neben nichts von dir. Es gibt keine Streaks, keine Ziele und keine Erinnerungen zurückzukommen. Dein Begleiter macht selbst Pausen, statt sie von dir zu fordern, und du kannst mitmachen oder es lassen.",
-    'neben.p_nd_4': "Wenn Zurückweisungsempfindlichkeit (RSD) kleine Misserfolge schmerzhaft macht: Hier gibt es nichts, das dich enttäuscht. Keinen sterbenden Baum, keine traurige Bohne, kein verlorenes Strickstück, keine gerissene Serie. Früher aufhören ist in Ordnung, deine Fokus-Minuten zählen trotzdem.",
-    'neben.p_nd_5': "Bei Misophonie können Essgeräusche alles kaputt machen. Dein Begleiter isst und trinkt völlig lautlos. Zu hören sind nur Regen, Schienen, Wellen, Wind, ein leises Brummen des Antriebs, braunes Rauschen und, wenn du magst, eine schnurrende Katze.",
+    'neben.p_nd_4': "Wenn RSD (Rejection Sensitivity Dysphoria) kleine Misserfolge schmerzhaft macht: Hier gibt es nichts, das dich enttäuscht. Keinen sterbenden Baum, keine traurige Bohne, kein verlorenes Strickstück, keine gerissene Serie. Früher aufhören ist in Ordnung, deine Fokus-Minuten zählen trotzdem.",
+    'neben.p_nd_5': "Bei Misophonie können Essgeräusche alles kaputt machen. Dein Begleiter isst und trinkt völlig lautlos. Zu hören sind je nach Raum nur Regen, Schienen, Wellen, Wind, ein leises Brummen des Antriebs, braunes Rauschen und, wenn du magst, eine schnurrende Katze.",
 
     'neben.h2_1': "Fokus ohne Schuldgefühle",
     'neben.p_1': "Klassische Fokus-Timer bestrafen dich, wenn das echte Leben dazwischenkommt. Ein Baum stirbt, ein Haustier wird traurig. neben macht es umgekehrt.",
