@@ -43,7 +43,7 @@ Once that baseline tension drops even a little, starting stops feeling like wadi
 
 ## Designing rooms that stay quiet in the background
 
-When I started designing the illustrated rooms for [neben](/en/neben), I kept coming back to one rule: **every detail has to earn its place without asking for attention.**
+When I started planning the rooms for [neben](/en/neben), I kept coming back to one rule: **every detail has to earn its place without asking for attention.**
 
 Look closely at the rainy cabin, the very first retreat you enter in **neben**, and you can feel how much restraint went into it.
 

@@ -99,8 +99,8 @@ export const termsApps: TermsApp[] = [
     name: 'abayo 2048',
     model: 'premium',
     what: {
-      en: 'a puzzle game based on the swipe-and-merge principle, with handcrafted levels, obstacles and a classic endless mode',
-      de: 'ein Denkspiel nach dem Wisch-und-Verschmelz-Prinzip mit handgebauten Levels, Hindernissen und einem klassischen Endlos-Modus',
+      en: 'a puzzle game based on the swipe-and-merge principle, with levels, obstacles and a classic endless mode',
+      de: 'ein Denkspiel nach dem Wisch-und-Verschmelz-Prinzip mit Levels, Hindernissen und einem klassischen Endlos-Modus',
     },
     privacyPath: { en: '2048/privacy-policy', de: '2048/datenschutz' },
     premium: {

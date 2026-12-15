@@ -52,7 +52,7 @@ Und Abos gibt es niemals. Entweder ist eine App für immer komplett kostenlos, g
 
 Dieses Prinzip zieht sich durch das gesamte Portfolio von **neuro&nbsp;/&#8198;dev**. [nalua](/de/nalua) (spürbare Atem-App) und [yurua](/de/yurua) (druckfreie Entscheidungshilfe) sind **für immer komplett kostenlos**, ohne jede Paywall. Wer die Entwicklung unterstützen möchte, kann freiwillig einmalig etwas dazugeben.
 
-[koushi](/de/koushi) (Gitterrätsel), [abayo 2048](/de/2048) (handgebautes 2048-Denkspiel) und [Calm Color Reveal](/de/calm-color-reveal) (reizarmes Ausmal-Abenteuer für Kinder und Erwachsene) bieten jeweils einen großzügigen, dauerhaft kostenlosen Bereich. Eine sich verlängernde Testphase gibt es dort nicht, für die Vollversion genau einen transparenten Einmalkauf.
+[koushi](/de/koushi) (Gitterrätsel), [abayo 2048](/de/2048) (levelbasiertes 2048-Denkspiel) und [Calm Color Reveal](/de/calm-color-reveal) (reizarmes Ausmal-Abenteuer für Kinder und Erwachsene) bieten jeweils einen großzügigen, dauerhaft kostenlosen Bereich. Eine sich verlängernde Testphase gibt es dort nicht, für die Vollversion genau einen transparenten Einmalkauf.
 
 Virtuelle Münzpakete, versteckte Pässe oder Dark Patterns in Momenten, in denen der Kopf ohnehin voll ist, wirst du bei mir nicht finden.
 

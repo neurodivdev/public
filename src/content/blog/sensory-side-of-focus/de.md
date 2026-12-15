@@ -41,9 +41,9 @@ Beim Klang gilt dasselbe: gleichmäßige Klangflächen wie sanfter Regen oder wa
 
 Sobald diese Grundspannung auch nur ein kleines Stück nachlässt, fühlt sich der erste Schritt nicht mehr an, als müsste man durch nassen Beton waten.
 
-## Wie ich die Räume in neben bewusst ruhig gestalte
+## Räume, die im Hintergrund ruhig bleiben
 
-Als ich angefangen habe, die illustrierten Räume für [neben](/de/neben) zu entwerfen, stand eine Regel über allem: **Jedes Detail muss zur Ruhe beitragen, keines darf um Aufmerksamkeit betteln.**
+Als ich angefangen habe, die Räume für [neben](/de/neben) zu planen, stand eine Regel über allem: **Jedes Detail muss zur Ruhe beitragen, keines darf um Aufmerksamkeit betteln.**
 
 Schaut man sich die Regenhütte an, den ersten Rückzugsort in **neben**, merkt man sofort, wie viel bewusste Zurückhaltung darin steckt.
 

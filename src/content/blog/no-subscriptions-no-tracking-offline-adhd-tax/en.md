@@ -52,7 +52,7 @@ And there are no subscriptions, ever. An app is either completely free forever, 
 
 You can see the same standard across the whole **neuro&nbsp;/&#8198;dev** library. [nalua](/en/nalua) (haptic breathing) and [yurua](/en/yurua) (zero-pressure decision maker) are **100% free forever**, with zero paywalls. Anyone who wants to support development can leave a voluntary one-time tip.
 
-[koushi](/en/koushi) (word-fit puzzles), [abayo 2048](/en/2048) (handcrafted 2048 brainteaser) and [Calm Color Reveal](/en/calm-color-reveal) (low-stimulation coloring for kids and adults) each give you generous permanent free content. Their trials never auto-convert, and a single, transparent one-time unlock gets you the full collection if you want it.
+[koushi](/en/koushi) (word-fit puzzles), [abayo 2048](/en/2048) (level-based 2048 brainteaser) and [Calm Color Reveal](/en/calm-color-reveal) (low-stimulation coloring for kids and adults) each give you generous permanent free content. Their trials never auto-convert, and a single, transparent one-time unlock gets you the full collection if you want it.
 
 You won't find virtual coin bundles, "Pro Passes" disguised as subscriptions or dark patterns nudging you at your most vulnerable moment.
 

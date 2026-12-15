@@ -28,7 +28,7 @@ export const ui = {
     'app_yurua_title': 'yurua',
     'app_yurua_desc': 'Resolve decision paralysis without pressure. A neuro-inclusive, calming tool to help you filter options and make everyday choices at your own pace.',
     'app_2048_title': 'abayo 2048',
-    'app_2048_desc': 'The classic swipe-and-merge puzzle, rebuilt as handcrafted levels with walls, holes and portals. No ads, no timer, no pressure. Just calm strategy.',
+    'app_2048_desc': 'The classic swipe-and-merge puzzle, rebuilt as a level-based puzzle with walls, holes and portals. No ads, no timer, no pressure. Just calm strategy.',
     'footerCopyright': "All rights reserved.",
     'footerAbout': "About neuro\u00a0/\u2006dev",
     'footerImprint': "Legal Notice",
@@ -335,11 +335,11 @@ export const ui = {
 
     // abayo 2048
     'plus2048.pageTitle': "abayo 2048 | Walls, Holes & Portals Brainteaser",
-    'plus2048.pageDesc': "A calm, handcrafted 2048 puzzle with walls, holes and portals. No ads, no timer, no tracking. Just strategy and visual silence.",
+    'plus2048.pageDesc': "A calm, level-based 2048 puzzle with walls, holes and portals. No ads, no timer, no tracking. Just strategy and visual silence.",
     'plus2048.heroImgAlt': "abayo 2048: the number 2048 with a glowing black hole in place of the zero",
 
     'plus2048.title': "abayo 2048",
-    'plus2048.intro': "<strong>The swipe-and-merge game you already know, turned into a handcrafted puzzle.</strong> You slide all numbers at once, merge equal values and try to reach each level's goal. This time, though, walls, holes and portals are in your way. No timer, no daily streaks, no pop-ups and no ads. Just you, the grid and a quiet design with a deep black theme.",
+    'plus2048.intro': "<strong>The swipe-and-merge game you already know, turned into a level-based puzzle.</strong> You slide all numbers at once, merge equal values and try to reach each level's goal. This time, though, walls, holes and portals are in your way. No timer, no daily streaks, no pop-ups and no ads. Just you, the grid and a quiet design with a deep black theme.",
 
     'plus2048.h2_1': "Obstacles That Change Everything",
     'plus2048.p_1': "The campaign has 50 levels in ten chapters and introduces new obstacles one at a time.",
@@ -361,7 +361,7 @@ export const ui = {
 
     'plus2048.h2_4': "Premium: One-Time Purchase, No Subscription",
     'plus2048.p_4': "If you want more, a single purchase unlocks everything.",
-    'plus2048.p_4_1': "That includes the full campaign: all ten chapters with 40 more levels of capacity holes, filter holes, brake fields, portals, wandering and sated holes, fading and jumping walls. The Lab adds 110 handcrafted expert levels in eleven chapters with wall mazes, wandering holes, portal networks and unusual board shapes.",
+    'plus2048.p_4_1': "That includes the full campaign: all ten chapters with 40 more levels of capacity holes, filter holes, brake fields, portals, wandering and sated holes, fading and jumping walls. The Lab adds 110 expert levels in eleven chapters with wall mazes, wandering holes, portal networks and unusual board shapes.",
     'plus2048.p_4_2': "The Void is an endless mode on 4×4, 5×5 or 6×6 boards where obstacles appear and vanish again: quiet, with walls, or as an abyss full of holes. On top of that you get the Time Traveler for unlimited undo and redo, a tactical preview of the next tile, and four extra color themes, each in light and dark.",
 
     'plus2048.ctaTitle': "Fifty levels, one grid, no hurry",
@@ -370,7 +370,7 @@ export const ui = {
 
     'plus2048.faq_title': "FAQ",
     'plus2048.faq_1_q': "What is abayo 2048?",
-    'plus2048.faq_1_a': "<b>abayo 2048</b> is a calm, level-based brainteaser built on the swipe-and-merge mechanics of 2048. Instead of an endless high-score grind, you solve handcrafted puzzles with walls, holes, brake fields and portals. If you like sokoban, sliding block puzzles or a relaxing logic game after work, it is made for you.",
+    'plus2048.faq_1_a': "<b>abayo 2048</b> is a calm, level-based brainteaser built on the swipe-and-merge mechanics of 2048. Instead of an endless high-score grind, you solve tricky puzzles with walls, holes, brake fields and portals. If you like sokoban, sliding block puzzles or a relaxing logic game after work, it is made for you.",
     'plus2048.faq_2_q': "How is it different from classic 2048?",
     'plus2048.faq_2_a': "Classic 2048 is mostly about luck and endurance. In <b>abayo 2048</b>, every level has a goal and a layout with obstacles that change how numbers slide. It rewards planning instead of grinding. And if you just want the original, the classic endless mode is included for free.",
     'plus2048.faq_3_q': "What is free, and what does Premium unlock?",
@@ -430,7 +430,7 @@ export const ui = {
     'app_yurua_title': 'yurua',
     'app_yurua_desc': 'Entscheidungsparalyse sanft auflösen. Ein reizarmes, neuro-inklusives Tool, das dir hilft, Alltagsentscheidungen ohne Druck und im eigenen Tempo zu treffen.',
     'app_2048_title': 'abayo 2048',
-    'app_2048_desc': 'Das bekannte Wisch-und-Verschmelz-Spiel als handgebautes Denkspiel mit Wänden, Löchern und Portalen. Keine Werbung, kein Timer, kein Druck. Nur ruhige Strategie.',
+    'app_2048_desc': 'Das bekannte Wisch-und-Verschmelz-Spiel als levelbasiertes Denkspiel mit Wänden, Löchern und Portalen. Keine Werbung, kein Timer, kein Druck. Nur ruhige Strategie.',
     'footerCopyright': "Alle Rechte vorbehalten.",
     'footerAbout': "Über neuro\u00a0/\u2006dev",
     'footerImprint': "Impressum",
@@ -737,11 +737,11 @@ export const ui = {
 
     // abayo 2048
     'plus2048.pageTitle': "abayo 2048 | Denkspiel mit Wänden, Löchern & Portalen",
-    'plus2048.pageDesc': "Ein ruhiges, handgebautes 2048-Denkspiel mit Wänden, Löchern und Portalen. Keine Werbung, kein Timer, kein Tracking. Nur Strategie und visuelle Stille.",
+    'plus2048.pageDesc': "Ein ruhiges, levelbasiertes 2048-Denkspiel mit Wänden, Löchern und Portalen. Keine Werbung, kein Timer, kein Tracking. Nur Strategie und visuelle Stille.",
     'plus2048.heroImgAlt': "abayo 2048: die Zahl 2048 mit einem leuchtenden schwarzen Loch anstelle der Null",
 
     'plus2048.title': "abayo 2048",
-    'plus2048.intro': "<strong>Das bekannte Wisch-und-Verschmelz-Spiel, als handgebautes Denkspiel.</strong> Du schiebst alle Kacheln gleichzeitig, verschmilzt gleiche Zahlen und versuchst, das Ziel des Levels zu erreichen. Diesmal liegen aber Wände, Löcher und Portale im Weg. Kein Timer, keine täglichen Serien, keine Pop-ups und keine Werbung. Nur du, das Raster und ein ruhiges Design mit tiefschwarzem Dunkelmodus.",
+    'plus2048.intro': "<strong>Das bekannte Wisch-und-Verschmelz-Spiel, als levelbasiertes Denkspiel.</strong> Du schiebst alle Kacheln gleichzeitig, verschmilzt gleiche Zahlen und versuchst, das Ziel des Levels zu erreichen. Diesmal liegen aber Wände, Löcher und Portale im Weg. Kein Timer, keine täglichen Serien, keine Pop-ups und keine Werbung. Nur du, das Raster und ein ruhiges Design mit tiefschwarzem Dunkelmodus.",
 
     'plus2048.h2_1': "Hindernisse, die alles verändern",
     'plus2048.p_1': "Die Kampagne hat 50 Levels in zehn Kapiteln und führt die Hindernisse nach und nach ein.",
@@ -772,7 +772,7 @@ export const ui = {
 
     'plus2048.faq_title': "FAQ",
     'plus2048.faq_1_q': "Was ist abayo 2048?",
-    'plus2048.faq_1_a': "<b>abayo 2048</b> ist ein ruhiges, levelbasiertes Denkspiel auf Basis der Wisch-und-Verschmelz-Mechanik von 2048. Statt endlosem Highscore-Grind löst du handgebaute Rätsel mit Wänden, Löchern, Brems-Feldern und Portalen. Wenn du Sokoban, Schiebepuzzle oder ein entspannendes Logikrätsel nach Feierabend magst, ist es genau das Richtige für dich.",
+    'plus2048.faq_1_a': "<b>abayo 2048</b> ist ein ruhiges, levelbasiertes Denkspiel auf Basis der Wisch-und-Verschmelz-Mechanik von 2048. Statt endlosem Highscore-Grind löst du knifflige Rätsel mit Wänden, Löchern, Brems-Feldern und Portalen. Wenn du Sokoban, Schiebepuzzle oder ein entspannendes Logikrätsel nach Feierabend magst, ist es genau das Richtige für dich.",
     'plus2048.faq_2_q': "Was ist anders als beim klassischen 2048?",
     'plus2048.faq_2_a': "Beim klassischen 2048 geht es vor allem um Glück und Ausdauer. In <b>abayo 2048</b> hat jedes Level ein Ziel und ein Layout mit Hindernissen, die verändern, wie die Zahlen rutschen. Belohnt wird Planung statt Grinden. Und wer einfach das Original spielen will, bekommt den klassischen Endlos-Modus kostenlos dazu.",
     'plus2048.faq_3_q': "Was ist kostenlos und was schaltet Premium frei?",
