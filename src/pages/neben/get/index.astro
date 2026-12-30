@@ -1,131 +1,46 @@
 ---
-// Feste Adresse in den Postkarten, die aus neben verschickt werden: Sie muss dauerhaft mit Status 200 bestehen bleiben.
-// Bewusst fast ohne Text, damit die Seite in allen App-Sprachen ohne Übersetzung funktioniert.
-import nunitoFontUrl from '@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2?url';
-import { useTranslations } from '../../../i18n/utils';
-import roomPicture from '../../../assets/neben/card.webp';
+// Feste Adresse in den Postkarten, die aus neben verschickt werden: Sie muss dauerhaft mit Status 200 bestehen bleiben,
+// damit Link-Vorschauen funktionieren. Leitet im Browser samt Kampagnen-Kennung auf die Sprachversion weiter.
+import { ui, defaultLang } from '../../../i18n/ui';
 import socialPreview from '../../../assets/neben/social_media_preview.webp';
-import appStoreBadgeEn from '../../../assets/store-badges/app_store_en.svg';
-import appStoreBadgeDe from '../../../assets/store-badges/app_store_de.svg';
-import playStoreBadgeEn from '../../../assets/store-badges/play_store_en.svg';
-import playStoreBadgeDe from '../../../assets/store-badges/play_store_de.svg';
 
-const t = useTranslations('en');
-const playStoreLink = 'https://play.google.com/store/apps/details?id=dev.neurodiv.neben';
-const appStoreLink = 'https://apps.apple.com/app/id6834490734';
+const supportedLangs = Object.keys(ui);
+const t = ui[defaultLang];
 const socialImageUrl = new URL(socialPreview.src, Astro.site);
-const pageUrl = new URL('/neben/get/', Astro.site);
-const description = 'A quiet animal companion that works beside you.';
-const fontFace = `@font-face { font-family: 'Nunito Variable'; font-display: optional; font-weight: 200 1000; src: url(${nunitoFontUrl}) format('woff2-variations'); }`;
 ---
 <!DOCTYPE html>
-<html lang="en">
+<html lang={defaultLang}>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#2A1D14">
-  <title>neben</title>
-  <meta name="description" content={description}>
+  <title>{t['neben.pageTitle']}</title>
+  <meta name="description" content={t['neben.pageDesc']}>
   <meta property="og:type" content="website">
-  <meta property="og:url" content={pageUrl}>
-  <meta property="og:title" content="neben">
-  <meta property="og:description" content={description}>
+  <meta property="og:title" content={t['neben.pageTitle']}>
+  <meta property="og:description" content={t['neben.pageDesc']}>
   <meta property="og:image" content={socialImageUrl}>
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:image" content={socialImageUrl}>
-  <link rel="preload" href={nunitoFontUrl} as="font" type="font/woff2" crossorigin>
-  <style is:inline set:html={fontFace}></style>
-</head>
-<body>
-  <main>
-    <img class="room" src={roomPicture.src} width={roomPicture.width} height={roomPicture.height} alt="A fox writes at a desk by lamplight while it rains outside." />
-    <h1>neben</h1>
-    <div class="stores">
-      <a class="app-store" href={appStoreLink}>
-        <img src={appStoreBadgeEn.src} data-german-badge={appStoreBadgeDe.src} alt={t('badge.appStoreAlt')} />
-      </a>
-      <a class="play-store" href={playStoreLink}>
-        <img src={playStoreBadgeEn.src} data-german-badge={playStoreBadgeDe.src} alt={t('badge.playStoreAlt')} />
-      </a>
-    </div>
-  </main>
-  <footer>
-    <a href="/en/neben/" data-german-href="/de/neben/">neurodiv.dev</a>
-    <a href="/en/legal-notice-impressum/" data-german-href="/de/impressum/">Impressum</a>
-  </footer>
 
-  <script>
-    import { withStoreCampaign } from '../../../scripts/storeCampaign';
-    import { appStoreProviderToken } from '../../../config/apps';
-
-    if (navigator.language.startsWith('de')) {
-      document.querySelectorAll<HTMLImageElement>('[data-german-badge]').forEach((badge) => { badge.src = badge.dataset.germanBadge!; });
-      document.querySelectorAll<HTMLAnchorElement>('[data-german-href]').forEach((link) => { link.href = link.dataset.germanHref!; });
-    }
-    if (/Android/.test(navigator.userAgent)) document.body.classList.add('android');
-    document.querySelectorAll<HTMLAnchorElement>('.stores a').forEach((link) => {
-      link.href = withStoreCampaign(link.href, window.location.search, appStoreProviderToken);
-    });
+  <script is:inline define:vars={{ supportedLangs, defaultLang }}>
+    const browserLang = (navigator.language || navigator.userLanguage || '').split('-')[0];
+    const targetLang = supportedLangs.includes(browserLang) ? browserLang : defaultLang;
+    window.location.replace('/' + targetLang + '/neben/get/' + window.location.search);
   </script>
 
   <style>
-    * { box-sizing: border-box; }
     body {
-      background-color: #2A1D14;
-      color: #F4EBD9;
-      font-family: 'Nunito Variable', system-ui, sans-serif;
+      background-color: #FAF8F5;
       margin: 0;
-      min-height: 100vh;
-      min-height: 100svh;
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
     }
-    main {
-      width: 100%;
-      max-width: 440px;
-      margin: auto;
-    }
-    .room {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 20px;
-    }
-    h1 {
-      font-size: 2.5rem;
-      font-weight: 800;
-      line-height: 1.2;
-      margin: 20px 0;
-    }
-    .stores {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-    .stores img {
-      display: block;
-      height: 56px;
-      width: auto;
-    }
-    .android .play-store { order: -1; }
-    footer {
-      display: flex;
-      gap: 8px 24px;
-      margin-top: 32px;
-    }
-    footer a {
-      color: #CFC8BB;
-      font-size: 0.9375rem;
-      padding: 12px 0;
-    }
-    a:focus-visible {
-      outline: 3px solid #D8B98C;
-      outline-offset: 4px;
-      border-radius: 8px;
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #0E0E11;
+      }
     }
   </style>
+</head>
+<body>
 </body>
 </html>

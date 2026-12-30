@@ -223,6 +223,7 @@ export const ui = {
     // neben
     'neben.pageTitle': "neben | Body Doubling App Without Guilt",
     'neben.pageDesc': "Body doubling for ADHD, autistic and PDA people, and for everyone else. A calm animal companion works quietly beside you. No camera, no streaks, no subscription. 100% private and offline.",
+    'neben.get_imgAlt': "A fox with round glasses writes at a cozy desk by lamplight while it rains outside",
     'neben.heroImgAlt': "neben app - a fox with round glasses writes at a cozy desk by lamplight in a rainy cabin, next to the words Body Doubling, zero pressure",
     'neben.title': "neben",
     'neben.intro': "<strong>Body doubling without guilt.</strong> Put your phone next to your laptop or your book, and a calm animal companion starts working at its own desk, right beside you. No camera, no strangers, no social pressure. If you need to step away, nothing dies and nobody gets sad. Your companion simply waits. <em>neben</em> is German for <em>beside</em>.",
@@ -625,6 +626,7 @@ export const ui = {
     // neben
     'neben.pageTitle': "neben | Body Doubling ohne Schuldgefühle",
     'neben.pageDesc': "Body Doubling für Menschen mit ADHS, Autismus und PDA und für alle anderen. Ein ruhiger Tier-Begleiter arbeitet still neben dir. Keine Kamera, keine Streaks, kein Abo. 100 % privat und offline.",
+    'neben.get_imgAlt': "Ein Fuchs mit runder Brille schreibt im Lampenlicht an einem gemütlichen Schreibtisch, draußen regnet es",
     'neben.heroImgAlt': "neben App - Ein Fuchs mit runder Brille schreibt im Lampenlicht an einem gemütlichen Schreibtisch in einer verregneten Hütte, daneben der Schriftzug Body Doubling ohne Druck",
     'neben.title': "neben",
     'neben.intro': "<strong>Body Doubling ohne Schuldgefühle.</strong> Leg dein Handy neben deinen Laptop oder dein Buch, und ein ruhiger Tier-Begleiter fängt an seinem eigenen Schreibtisch an zu arbeiten, direkt neben dir. Keine Kamera, keine Fremden, kein sozialer Druck. Wenn du kurz weg musst, stirbt nichts und niemand wird traurig. Dein Begleiter wartet einfach.",
