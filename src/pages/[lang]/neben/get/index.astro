@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import roomPicture from '../../../../assets/neben/card.webp';
+import { getLangFromUrl, getStaticPathsFromUi, useTranslations } from '../../../../i18n/utils';
+
+export function getStaticPaths() {
+  return getStaticPathsFromUi();
+}
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const badges = import.meta.glob<{ default: ImageMetadata }>('../../../../assets/store-badges/*.svg', { eager: true });
+const getBadge = (store: string) => badges[`../../../../assets/store-badges/${store}_${lang}.svg`].default;
+
+// Ohne Sprache und Land, weil die Karten in allen App-Sprachen verschickt werden: Der Store wählt selbst.
+const playStoreLink = 'https://play.google.com/store/apps/details?id=dev.neurodiv.neben';
+const appStoreLink = 'https://apps.apple.com/app/id6834490734';
+---
+
+<BaseLayout
+    title={t('neben.pageTitle')}
+    description={t('neben.pageDesc')}
+    noindex
+>
+  <div class="get-app">
+    <h1>{t('neben.title')}</h1>
+    <img class="room" src={roomPicture.src} width={roomPicture.width} height={roomPicture.height} alt={t('neben.get_imgAlt')} />
+    <div class="stores">
+      <a href={appStoreLink}><img src={getBadge('app_store').src} alt={t('badge.appStoreAlt')} /></a>
+      <a href={playStoreLink}><img src={getBadge('play_store').src} alt={t('badge.playStoreAlt')} /></a>
+    </div>
+  </div>
+
+  <style>
+    .get-app {
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2.5rem;
+      line-height: 1.2;
+      margin: 20px 0 16px;
+    }
+    .room {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 20px;
+    }
+    .stores {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+    }
+    .stores img {
+      display: block;
+      height: min(56px, (100vw - 52px) / 6.6);
+      width: auto;
+    }
+  </style>
+</BaseLayout>
