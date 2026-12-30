@@ -32,5 +32,5 @@ export default defineConfig({
     '/asmr-color-reveal-kids/privacy-policy': '/calm-color-reveal/privacy-policy'
   },
 
-  integrations: [sitemap({ filter: (page) => !page.includes('/2048/c/') && !page.includes('/prereg-terms/') })]
+  integrations: [sitemap({ filter: (page) => !page.includes('/2048/c/') && !page.includes('/prereg-terms/') && !page.includes('/neben/get/') })]
 });
